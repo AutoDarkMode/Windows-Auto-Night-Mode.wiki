@@ -12,3 +12,4 @@ After installing Dark Reader it should appear on the upper right corner of your 
 A new menu opens. In the next step click on the three dots right next to the on/off switch.  
 ![Screenshot of the three dots next to on/off](https://windowsarea.de/wp-content/uploads/2020/06/ADM_DarkReaderTutorial_2.png)  
 In the last step you need to activate _Use system color scheme_ in the newly opened menu.  
+![Screenshot of the option menu, that allows multiple automation settings](https://windowsarea.de/wp-content/uploads/2020/06/ADM_DarkReaderTutorial_3.png)  
