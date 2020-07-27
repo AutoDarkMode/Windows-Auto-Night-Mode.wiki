@@ -2,7 +2,6 @@ This list represents a number of Apps & alternatives reacting to the Windows App
 
 ## Alternatives
 * Notepad: [Notepads](https://www.microsoft.com/store/productId/9NHL4NSC67WM)
-* Telegram: [Unigram](https://www.microsoft.com/de-de/p/unigram-a-telegram-universal-experience/9n97zckpd60q) (note: uses own auto dark mode switcher)
 
 ## Plugins
 * Visual Studio: [Auto Theme Switcher for Win10 Dark Mode](https://marketplace.visualstudio.com/items?itemName=NickJohn.AutoThemeSwitcherForWin10DarkMode)
@@ -13,3 +12,4 @@ This list represents a number of Apps & alternatives reacting to the Windows App
 
 ## Apps
 * [Telegram Desktop](https://www.microsoft.com/store/productId/9NZTWSQNTD0S) (Three-stroke-menu → Settings → Chat settings → Auto-Night Mode)
+* [Visual Studio Code](https://code.visualstudio.com/) (Add _"window.autoDetectColorScheme": true_ in settings.json
