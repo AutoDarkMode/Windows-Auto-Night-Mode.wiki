@@ -12,3 +12,4 @@ This list represents a number of Apps & alternatives reacting to the Windows App
 * Firefox: [Dark Reader](https://github.com/Armin2208/Windows-Auto-Night-Mode/wiki/Every-website-in-dark-mode-with-Dark-Reader)
 
 ## Apps
+* [Telegram Desktop](https://www.microsoft.com/store/productId/9NZTWSQNTD0S) (Three-stroke-menu → Settings → Chat settings → Auto-Night Mode)
