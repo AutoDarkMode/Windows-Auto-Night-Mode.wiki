@@ -7,5 +7,6 @@ Here you find some useful information about the app. Just checkout the sidebar a
 - [List of Apps with Auto Dark Mode support](https://github.com/Armin2208/Windows-Auto-Night-Mode/wiki/Apps-with-Auto-Dark-Mode-support)
 - [Dark Mode for Webbrowser](https://github.com/Armin2208/Windows-Auto-Night-Mode/wiki/Dark-Mode-for-Webbrowser)
 
-# For Developers:
+# For Developers
 - [Command line arguments/parameters](https://github.com/Armin2208/Windows-Auto-Night-Mode/wiki/Command-line-arguments-%7C-parameters)
+- [Adding new modules (Version X)](https://github.com/Armin2208/Windows-Auto-Night-Mode#for-developers-adding-new-modules)
