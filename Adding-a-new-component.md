@@ -4,7 +4,7 @@
 
 Components in Auto Dark Mode are usually sufficient to implement most features into AutoDarkMode.
 For all functionality that is related to switching a theme from light to dark, or vice versa, a component is used.
-If you find yourself limited by that, please go to the "Adding a new module" section. Components get called on every theme switch and do not get registered to a timer, but instead the component manager. 
+If you find yourself limited by that, please go to the "[Adding a new module](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/wiki/Adding-a-new-module)" section after careful considerating. Components get called on every theme switch and do not get registered to a timer, but instead the component manager. 
 
 ## How do they function?
 
