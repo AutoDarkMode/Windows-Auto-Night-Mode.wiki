@@ -50,7 +50,11 @@ They must be placed in `AutoDarkModeSvc\SwichComponents\Addons`
  }
 ```
 
+### Exception handling
+You are expected to handle all exceptions in the component.
+
 ### Override capabilities 
+
 The three main methods/properties you need to implement to get a component to work are:
 | Method or Property | Purpose |
 |--------------------|-----------|
@@ -58,26 +62,25 @@ The three main methods/properties you need to implement to get a component to wo
 | ComponentNeedsUpdate | This is the place to set the component update logic as mentioned before |
 | HandleSwitch | The method that is called when a theme switch is invoked automatically or by a user. This is only called if ComponentNeedsUpdate returned true. You **may not** call this method on your own, unless you have a really solid explanation as to why you need this. |
 
-
-The following properties and methods are availalbe to you in the base class:
+#### The following properties and methods are availalbe to you in the base class:
 | Method or Property | Purpose |
 |--------------------|-----------|
 | ForceSwitch | Whether the component must update. Note: This property will return back to false once a theme switch was invoked once with it |
 | Settings | A settings object containing the component base settings, as well as your custom settings object |
 | SettingsBefore | the same settings object, but one revision older. In case you need to detect changes in configuration in the component to set the state |
 
-The following methods and properties are available to you to override in case you need extra functionality
+#### The following methods and properties are available to you to override in case you need extra functionality
 ```C#
     // the order in which the component is invoked when switching to light or dark mode
     public override int PriorityToLight => 30;
     public override int PriorityToDark => 30;
     
-
+    // Called whenever the AutoDarkMode Config file is updated
+    // Note: This is called regardless of whether the change affects the component or not
     // Used If a component needs to change its state when the config file is updated.
     // For example if a setting changes and the component would need to be called,
     // you would change it here, such that ComponentNeedsUpdate returns true next time until the component is up-to-date again.
     // you MUST call the base class method.
-    // this method is called whenever the config file is updated, regardless of whether the change affects the component or not
     public override void UpdateSettingsState(object newSettings)
     {
         base.UpdateSettingsState(newSettings);
@@ -99,6 +102,23 @@ The following methods and properties are available to you to override in case yo
         // your code here
         base.DisableHook();
     }
+```
+
+### Logging
+The component has an NLog Logger available to use, reachable via
+- `Logger.Info(string message)` or `Logger.Info(Exception ex, string message)` for info messages
+- `Logger.Warn(string message)` or `Logger.Info(Exception ex, string message)` for warning that are non critical
+- `Logger.Error(string message)` or `Logger.Info(Exception ex, string message)` for errors
+- `Logger.Debug(string message)` or `Logger.Info(Exception ex, string message)` for debugging purposes (not shown in prod by default)
+
+You should also call `Logger.Info` at the end of `HandleSwitch`, including 
+- what the theme is now
+- what it was before
+- what the mode is
+
+**Example taken from log file:**
+```
+2021-10-04 07:35:12 | Info | AppsSwitch.HandleSwitch: update info - previous: Dark, current: Light, mode: Switch 
 ```
 
 ## Settings Object
@@ -135,9 +155,7 @@ A really simple example of a `ComponentNeedsUpdate` that makes use of this conve
 
 ```C#
     private Theme currentComponentTheme;
-    .
-    .
-    .
+    ...
     public override bool ComponentNeedsUpdate(Theme newTheme)
     {
         if (Settings.Component.Mode == Mode.DarkOnly && currentComponentTheme != Theme.Dark)
@@ -184,3 +202,49 @@ public class Addons
 ## Registering a component
 That's it, you're all done!
 You can now add your component to the component manager by opening `AutoDarkModeSvc\ComponentManager.cs
+
+You will need to register it in three places.
+
+- Create a private readonly field with the component's interface `ISwitchComponent` and initialize it as a field
+```C#
+    ...
+    //Others!
+    private readonly ISwitchComponent AppsSwitch = new AppsSwitch();
+    private readonly ISwitchComponent ColorFilterSwitch = new ColorFilterSwitch();
+    ...
+    //Yours!
+    private readonly ISwitchComponent MyComponentSwitch = new MyComponentSwitchSwitch();
+```
+
+- Add it to the UpdateSettings method
+
+```C#
+  public void UpdateSettings() 
+  {
+     //you will also find other components here like
+     AppsSwitch.UpdateSettingsState(Builder.Config.AppsSwitch);
+     //Add yours below, this is mandatory to receive updates when the settings change
+     //Don't forget the Addons subclass!
+     MyComponentSwitch.UpdateSettingsState(Builder.Config.Addons.MyComponentSwitch);
+  }
+```
+
+- Add it to the list of enabled components
+
+```C#
+    ComponentManager()
+    {
+        Builder = AdmConfigBuilder.Instance();
+        Components = new List<ISwitchComponent>
+        {
+            AppsSwitch,
+            ...
+            //Yours here
+            MyComponentSwitch
+        };
+        UpdateSettings();
+    }
+```
+
+## Finishing up
+That's it, your component is now registered. Please check if it updates correctly and works without errors before submitting it!
