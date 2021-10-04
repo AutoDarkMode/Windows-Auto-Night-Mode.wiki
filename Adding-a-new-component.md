@@ -76,13 +76,7 @@ The three main methods/properties you need to implement to get a component to wo
     // the order in which the component is invoked when switching to light or dark mode
     public override int PriorityToLight => 30;
     public override int PriorityToDark => 30;
-    
-    // Called whenever the AutoDarkMode Config file is updated
-    // Note: This is called regardless of whether the change affects the component or not
-    // Used If a component needs to change its state when the config file is updated.
-    // For example if a setting changes and the component would need to be called,
-    // you would change it here, such that ComponentNeedsUpdate returns true next time until the component is up-to-date again.
-    // you MUST call the base class method.
+
     public override void UpdateSettingsState(object newSettings)
     {
         base.UpdateSettingsState(newSettings);
@@ -105,6 +99,17 @@ The three main methods/properties you need to implement to get a component to wo
         base.DisableHook();
     }
 ```
+
+### How to use UpdateSettingsState
+It is called whenever the AutoDarkMode Config file is updated and **BEFORE** `ComponentNeedsUpdate` and `Switch` are called
+
+**Note: This is called regardless of whether the change affects the component or not**
+
+Used If a component needs to change its state when the config file is updated.
+For example if a setting changes and the component would need to be called, you would change it here. 
+Then `ComponentNeedsUpdate` returns `true` next time until the component is up-to-date again.
+**You MUST call the base class method.**
+
 
 ### Logging
 The component has an NLog Logger available to use, reachable via
