@@ -9,4 +9,5 @@ Here you find some useful information about the app. Just checkout the sidebar a
 
 # For developers
 - [Command line arguments/parameters](https://github.com/Armin2208/Windows-Auto-Night-Mode/wiki/Command-line-arguments-%7C-parameters)
-- [Adding new modules (Version X)](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/wiki/Developer-Instructions)
+- [Adding new components](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/wiki/Adding-a-new-component)
+- [Adding new modules](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/wiki/Adding-a-new-module)
