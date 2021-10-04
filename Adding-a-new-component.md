@@ -10,7 +10,7 @@ If you find yourself limited by that, please go to the "[Adding a new module](ht
 
 Auto Dark Mode runs modules on a Timer, which in turn call a switch theme instruction. This instruction checks all registered components by calling `ComponentNeedsUpdate` to see whether a component needs to run code. 
 
-Since the timer is called periodically, it is important that this method returns `false` when no change in configuration or state occured since the last update.
+Since the timer is called periodically, it is important that this method returns `false` when no change in configuration or state occurred since the last update.
 
 A convention we have adhered to currently is to use a variable (or similar) in each component that tracks if it is currently in Dark Theme or Light Theme mode state.
 If a user changes a component setting, this variable needs to either be updated, or set to `Unknown`
