@@ -9,7 +9,7 @@ If you find yourself limited by that, please go to the "[Adding a new module](ht
 ## How do they function?
 
 Auto Dark Mode runs modules on a Timer, which in turn call a switch theme instruction. This instruction checks all registered components by calling `ComponentNeedsUpdate` to see whether a component needs to run code. 
-If this method returns true, `Switch` is called automatically which again calls `HandleSwitch`, which is implemented by you!
+If this method returns true, `Switch` is called automatically that calls `HandleSwitch`, which is implemented by you!
 
 Since the timer is called periodically, it is important that this method returns `false` when no change in configuration or state occurred since the last update.
 
