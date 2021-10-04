@@ -65,7 +65,7 @@ The three main methods/properties you need to implement to get a component to wo
 | ComponentNeedsUpdate | This is the place to set the component update logic as mentioned before |
 | HandleSwitch | The method that is called when a theme switch is invoked automatically or by a user. This is only called if ComponentNeedsUpdate returned true. You **may not** call this method on your own, unless you have a really solid explanation as to why you need this. |
 
-#### The following properties and methods are availalbe to you in the base class:
+#### The following properties and methods are available to you in the base class:
 | Method or Property | Purpose |
 |--------------------|-----------|
 | ForceSwitch | Whether the component must update. Note: This property will return back to false once a theme switch was invoked once with it |
