@@ -110,6 +110,77 @@ Example:
 
 All settings objects must be placed in `AutoDarkModeConfig\ComponentSettings\Addons` (create directory if doesn't exist).
 
-A settings object inherits from either `BaseSettings` or `BaseSettingsEnabled`, if the component needs to be enabled by default. Please only use the latter in agreement with the maintainers
+A settings object inherits from either `BaseSettings` or `BaseSettingsEnabled`, if the component needs to be enabled by default. Please only use the latter if a prior agreement with the maintainers was reached.
+
+Create a new class that represent your settings. Please follow the convention of the other modules.
+
+### Mode
+Usually, for setting the switch modes, we use a Mode enum that contains the following values:
+```
+public enum Mode
+{   
+    Switch = 0, // meant to be used if the component should run when a theme switch is invoked
+    LightOnly = 1, // meant to be used if the component should always use the dark state
+    DarkOnly = 2 // meant to be used if the component should always use the light state
+};
+```
+
+**Example:**
+- The component that switches the windows app theme is set to `Mode.Switch` if the user wants to have the windows app theme switch on a day/night trigger. 
+- When it is set to `Mode.DarkOnly`, it will call its logic to switch to dark whenever necessary
+- When it is set to `Mode.LightOnly`, it will call its logic to switch to light whenever necessary
+
+A really simple example of a `ComponentNeedsUpdate` that makes use of this convention:
 
 
+```C#
+    private Theme currentComponentTheme;
+    .
+    .
+    .
+    public override bool ComponentNeedsUpdate(Theme newTheme)
+    {
+        if (Settings.Component.Mode == Mode.DarkOnly && currentComponentTheme != Theme.Dark)
+        {
+            return true;
+        }
+        else if (Settings.Component.Mode == Mode.LightOnly && currentComponentTheme != Theme.Light)
+        {
+            return true;
+        }
+        else if (Settings.Component.Mode == Mode.Switch && currentComponentTheme != newTheme)
+        {
+            return true;
+        }
+        return false;
+    }
+```
+
+### Other settings
+
+For all other settings, you are free to create whatever your settings .cs file. You can add classes there if necessary and init them inside your custom settings object.
+However, a settings object **must not** have public methods, only properties!
+All public properties will get serialized and deserialized.
+
+### Accessing the settings object
+The settings object can be reached in the component via `Settings.Component.{whatever properties you have defined}`
+
+### Adding a settings object to the config:
+Open the `AutoDarkModeConfig\AdmConfig.cs` file
+
+Add your component to the Addons object like so:
+```C#
+public class Addons
+{
+    public Addons()
+    {
+        MyComponentSwitchSettings = new BaseSettings<MyComponentSwitchSettings>();
+    }
+    //put your custom settings here!
+    public BaseSettings<MyComponentSwitchSettings> MyComponentSwitch { get; set; }
+}
+```
+
+## Registering a component
+That's it, you're all done!
+You can now add your component to the component manager by opening `AutoDarkModeSvc\ComponentManager.cs
