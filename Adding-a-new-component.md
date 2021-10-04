@@ -12,7 +12,7 @@ Auto Dark Mode runs modules on a Timer, which in turn call a switch theme instru
 
 Since the timer is called periodically, it is important that this method returns `false` when no change in configuration or state occurred since the last update.
 
-A convention we have adhered to currently is to use a variable (or similar) in each component that tracks if it is currently in Dark Theme or Light Theme mode state.
+A convention we have adhered to currently is to use a variable (or similar) in each component that tracks if it is currently in dark or light mode.
 If a user changes a component setting, this variable needs to either be updated, or set to `Unknown`
 
 **Example for a simple component:**
