@@ -1,6 +1,11 @@
+## When should I use modules?
+Modules are required whenever you need to run logic that has to be **outside** of the theme switching functionality of Auto Dark Mode. If you want to add a feature that is called when the theme switches to light or dark, please implement a [component](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/wiki/Adding-a-new-component) instead
+
+## Procedure
+
 In case you want to contribute and add a new module, here's how:
 
-### Understanding how a module works
+## Understanding how a module works
 
 AutoDarkMode uses a modular timer based system. Each module is registered or deregistered to a specific timer when it is enabled or disabled. The first step therefore usually consists of creating an `Enabled` property or config class for your module in `Config/AdmConfig.cs`.
 Only read operations are allowed to this config file. If you need write access, you will need to add a new configuration class and file and save it separately.
@@ -39,7 +44,7 @@ You will then need to override
 
 There are preconfigured timer names in `Timers/TimerName.cs` that tick at different intervals. An example on how to add new timers will come at a later point in time.
 
-### Adding a module to the module warden
+## Adding a module to the module warden
 Each module is automatically controlled by the module warden, which is a module itself that runs by default. It manages enabling and disabling modules on any timer based on the current configuration file state. You can add your modules to the software by changing the `Fire()` method in `Modules/ModuleWardenModule.cs`
 
 It looks similar to this one:
