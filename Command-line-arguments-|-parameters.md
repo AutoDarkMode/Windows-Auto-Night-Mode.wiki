@@ -1,11 +1,36 @@
+All commands return a response, containing:
+- a StatusCode 
+- a message (optional)
+- details (optional)
+delimited by `\nAdmApiDataRow=`
+
+Available Status Codes are:
+- Available
+- New
+- NoLocAccess
+- Err
+- Ok
+- Timeout
+- UnsupportedOperation
+- No
+- Disabled
+- InProgress
+
 | Parameter | Description |
 | --------- | ----------- |
-| /switch | Switches the theme based on the scheduled time |
-| /swap | Swaps the current theme (dark -> light ; light -> dark) |
-| /location | Updates suntimes |
-| /dark | Switches to the dark theme |
-| /light | Switches to the light theme |
-| /update | Checks GitHub for app updates |
-| /uninstall | Removes all tasks, autostart entry and disables color filter |
-| /removeTask | Removes all tasks |
-| /removeAutostart | Removes autostart entry (only if Logon task is disabled) |
+| --switch | Invokes a theme switch based on time. Only returns an ApiResponse with StatusCode.Ok or a StatusCode.Timeout |
+| --swap | Basically useless currently, needs rework |
+| --light | Forces light theme and sets the GlobalState force flag. Only returns an ApiResponse with StatusCode.Ok or a StatusCode.Timeout|
+| --dark | Forces dark theme and sets the GlobalState force flag. Only returns an ApiResponse with StatusCode.Ok or a StatusCode.Timeout |
+| --no-force | Resets the GlobalState force theme flag. Only returns an ApiResponse with StatusCode.Ok or a StatusCode.Timeout |
+| --check-for-update | Checks for updates silently <br/> ApiResponse with StatusCode.New if an update is available, <br/> StatusCode.Ok if no update is available <br/> StatusCode. Err if an error has occurred. <br/> Message carries the current version string <br/> Details carries a yaml serialized UpdateInfo object |
+| --check-for-update-notify| Checks for updates loudly (shows toast message)ApiResponse object as string with StatusCode.New if an update is available, <br/>StatusCode.Ok if no update is available <br/>StatusCode.Err if an error has occurred. <br/>StatusCode.UnsupportedOperation if ADM has been installed in all users mode <br/>StatusCode.Disabled if a manual update is required <br/> Message carries the current version string <br/> Details carries a yaml serialized UpdateInfo object |
+| --update | Invokes an update. this requires that CheckForUpdate has been run beforehand <br/> Returns an ApiResponse object as string with StatusCode.New if an update can be performed, <br/> StatusCode.UnsupportedOperation if ADM has been installed in all users mode <br/> StatusCode.Disabled if a manual update is required <br/> Returns any other status code if the update was not possible.|
+| --geolocator-is-updating | Checks if the geolocator is currently updating <br/>Returns an ApiResponse object as string withStatusCode.Ok if the locator is not updatingStatusCode.InProgress if the geolocator is currently updating |
+| --add-autostart | Add Auto Dark Mode to the autostart |
+| --remove-autostart| Removes Auto Dark Mode from the autostart |
+| --exit | Shuts down Auto Dark Mode |
+| --detect-monitors | Redetects monitors for setting a wallpaper |
+| --clean-monitors | Removes monitors from the config file that are no longer being used by Windows |
+| --update-failed | Sends a notification to the user that the update process failed. This is only intended to be used by the updater |
+| --test-notifications | Sends a test notification, which one that is is whatever we feel like |
