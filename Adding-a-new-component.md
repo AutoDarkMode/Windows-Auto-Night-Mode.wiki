@@ -33,7 +33,7 @@ They must be placed in `AutoDarkModeSvc\SwichComponents\Addons`
 ### Minimum working setup
 
 ```C#
- class MyComponentSwitch : BaseComponent<MyComponentSwitchSettings> 
+ class MyComponentSwitch : BaseComponent<object> 
  {
     // if you need a constructor, call it like this
     public MyComponentSwitch() : base() { //your code here }
