@@ -3,7 +3,7 @@ Welcome to the Windows Auto Dark Mode wiki!
 Here you find some useful information about the app. Just checkout the sidebar at the right side.
 
 # For everyone
-- [Troubleshooting](https://github.com/Armin2208/Windows-Auto-Night-Mode/wiki/Troubleshooting)
+- [Troubleshooting (Version 3.X)](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/wiki/Troubleshooting-ADM-3.X)
 - [List of Apps with Auto Dark Mode support](https://github.com/Armin2208/Windows-Auto-Night-Mode/wiki/Apps-with-Auto-Dark-Mode-support)
 - [Dark Mode for Webbrowser](https://github.com/Armin2208/Windows-Auto-Night-Mode/wiki/Dark-Mode-for-Webbrowser)
 
