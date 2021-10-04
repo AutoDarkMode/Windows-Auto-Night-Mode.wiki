@@ -1,5 +1,3 @@
-# For developers: adding new modules
-
 In case you want to contribute and add a new module, here's how:
 
 ### Understanding how a module works
