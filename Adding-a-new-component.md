@@ -40,6 +40,7 @@ They must be placed in `AutoDarkModeSvc\SwichComponents\Addons`
     public MyComponentSwitch() : base() { //your code here }
     public override bool ThemeHandlerCompatibility => false;
 
+    // see below for more detailed description
     public override bool ComponentNeedsUpdate(Theme newTheme)
     {
         // your code here
