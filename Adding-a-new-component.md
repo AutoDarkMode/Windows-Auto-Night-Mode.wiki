@@ -2,7 +2,7 @@
 
 ## When should I use components?
 
-Components in Auto Dark Mode are usually sufficient to implement most features for AutoDarkMode.
+Components in Auto Dark Mode are usually sufficient to implement most features related to theme switching.
 For all functionality that is related to switching a theme from light to dark, or vice versa, a component is used.
 If you find yourself limited by that, please go to the "[Adding a new module](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/wiki/Adding-a-new-module)" section after careful considerating. Components get called on every theme switch and do not get registered to a timer, but instead the component manager. 
 
