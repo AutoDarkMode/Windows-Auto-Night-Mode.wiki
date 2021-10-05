@@ -79,6 +79,7 @@ The three main methods/properties you need to implement to get a component to wo
     public override int PriorityToLight => 30;
     public override int PriorityToDark => 30;
 
+    // see below for more detailed description
     public override void UpdateSettingsState(object newSettings)
     {
         base.UpdateSettingsState(newSettings);
