@@ -108,9 +108,7 @@ It is called whenever the AutoDarkMode Config file is updated and **BEFORE** `Co
 
 **Note: This is called regardless of whether the change affects the component or not**
 
-Used If a component needs to change its state when the config file is updated.
-For example if a setting changes and the component would need to be called, you would change it here. 
-Then `ComponentNeedsUpdate` returns `true` next time until the component is up-to-date again.
+If a setting in the configuration changes that affects the component, you would set its state here such that `ComponentNeedsUpdate` returns `true` next time, until the component is up-to-date again.
 **You MUST call the base class method.**
 
 
