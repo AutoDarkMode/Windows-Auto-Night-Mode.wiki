@@ -104,9 +104,9 @@ The three main methods/properties you need to implement to get a component to wo
 ```
 
 ### How to use UpdateSettingsState
-It is called whenever the AutoDarkMode Config file is updated and **BEFORE** `ComponentNeedsUpdate` and `Switch` are called
+It is called whenever the AutoDarkMode Config file is updated and **BEFORE** `ComponentNeedsUpdate` and `Switch`.
 
-**Note: This is called regardless of whether the change affects the component or not**
+**Note: This method will be called regardless of whether the change affects the component or not**
 
 If a setting in the configuration changes that affects the component, you would set its state here such that `ComponentNeedsUpdate` returns `true` next time, until the component is up-to-date again.
 **You MUST call the base class method.**
