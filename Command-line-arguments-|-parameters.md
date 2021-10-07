@@ -2,6 +2,7 @@ All commands return a response, containing:
 - a StatusCode 
 - a message (optional)
 - details (optional)
+
 delimited by `\nAdmApiDataRow=`
 
 Available Status Codes are:
