@@ -1,6 +1,6 @@
 Welcome to the Windows Auto Dark Mode wiki!
 
-Here you find some useful information about the app. Just checkout the sidebar at the right side.
+Here you can find some useful information about the app. Just check out the sidebar on the right!
 
 # For everyone
 - [Troubleshooting (Version 3.X)](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/wiki/Troubleshooting-ADM-3.X)
