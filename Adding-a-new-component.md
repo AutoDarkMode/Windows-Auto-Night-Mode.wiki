@@ -144,7 +144,7 @@ Create a new class that represent your settings. Please follow the convention of
 
 ### Mode
 Usually, for setting the switch modes, we use a Mode enum that contains the following values:
-```
+```C#
 public enum Mode
 {   
     Switch = 0, // meant to be used if the component should run when a theme switch is invoked
