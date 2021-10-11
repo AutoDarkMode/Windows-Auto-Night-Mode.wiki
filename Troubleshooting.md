@@ -1,3 +1,10 @@
 If you have an issue with Auto Dark Mode X, please try the following things first before opening an issue:
 
-- None yet because we just released.
+## My Auto Dark Mode is not starting with Windows!
+
+- Open the Auto Dark Mode App, go to "Settings" and scroll down to the Autostart section.
+- Verify that the Toggle is set to "On"
+- Verify that the Path is matching the install location of Auto Dark Mode
+- Verify that the Autostart entry is not disabled (Auto Dark Mode will warn you about this)
+
+If the toggle switch is "Off", please re-enable it. If the path does not match, you can click on the "Refresh Autostart" button to reset the path.
