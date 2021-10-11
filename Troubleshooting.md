@@ -7,4 +7,4 @@ If you have an issue with Auto Dark Mode X, please try the following things firs
 - Verify that the Path is matching the install location of Auto Dark Mode
 - Verify that the Autostart entry is not disabled in Windows (Auto Dark Mode will warn you about this)
 
-If the toggle switch is "Off", please re-enable it. If the path does not match, you can click on the "Refresh Autostart" button to reset the path.
+If the toggle switch is "Off", please re-enable it. If the path does not match, you can click on the "Refresh Autostart" button to refreh the entry.
