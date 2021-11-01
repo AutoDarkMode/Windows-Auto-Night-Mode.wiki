@@ -95,6 +95,7 @@ The three main methods/properties you need to implement to get a component to wo
     }
 
     // called whenever the component is disabled (Settings.Enabled changes to false)
+    // the disable hook must set all internally tracked settings to a neutral state, as components classes are never dereferenced.
     // you MUST call the base class method on override
     public override void DisableHook()
     {
