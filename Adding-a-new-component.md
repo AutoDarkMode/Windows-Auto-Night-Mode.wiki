@@ -86,17 +86,18 @@ The three main methods/properties you need to implement to get a component to wo
         // your code here
     }
 
-    // called whenever the component is enabled for the first time (Settings.Enabled changes to true)
-    // you MUST call the base class method on override 
+    // called whenever the component is enabled for the first time (Settings.Enabled changes to true).
+    // You MUST call the base class method on override 
     public override void EnableHook()
     {
         // your code here
         base.EnableHook();
     }
 
-    // called whenever the component is disabled (Settings.Enabled changes to false)
-    // the disable hook must set all internally tracked settings to a neutral state, as components classes are never dereferenced.
-    // you MUST call the base class method on override
+    // called whenever the component is disabled (Settings.Enabled changes to false).
+    // The disable hook must set all internally tracked settings to a neutral state
+    // as components classes are never dereferenced.
+    // You MUST call the base class method on override
     public override void DisableHook()
     {
         // your code here
