@@ -4,8 +4,8 @@ Rudimentary UI support will be added (enabling/disabling and opening of the conf
 We may eventually provide full UI support for this at a later point. Please do not ask for UI support or an ETA.
 
 ### How do I find the scripts config file?
-- Open the Auto Dark Mode config folder (right click the tray icon and select "Open Config Directory" or go to the Settings page in the app and select "Open config folder".
-- Open the `scripts.yaml` file
+- Open the Auto Dark Mode config folder (right click the tray icon and select "Open Config Directory" or go to the Settings page in the app and select "Open config folder"). 
+- Open the `scripts.yaml` file. 
 
 ### Guide
 Once you open the file with your favorite editor, you will see an already defined example.
@@ -39,7 +39,7 @@ Component:
     Command: cmd
     ArgsLight: 
       - /c
-      - echo I am a dark command
+      - echo I am a light command
     ArgsDark: [/c, echo I am a dark command]
 ```
 
