@@ -62,7 +62,7 @@ You are expected to handle all exceptions in the component.
 The three main methods/properties you need to implement to get a component to work are:
 | Method or Property | Purpose |
 |--------------------|-----------|
-| ThemeHandlerCompatibility | true or false depending on whether you want your component to be compatible with full windows theme switching. <br/> I.e, does it add something to the native theme switching, or does it mirror a feature? For the former, set to true, for the latter, set to no. <br/> **Example:** Color filters are compatible, but not setting the apps theme |
+| ThemeHandlerCompatibility | true or false depending on whether you want your component to be compatible with full windows theme switching. <br/> I.e, does it add something to the native theme switching, or does it mirror a feature? For the former, set to true, for the latter, set to no. <br/> **Example:** Color filters and office switch are compatible, but not setting the apps theme |
 | ComponentNeedsUpdate | This is the place to set the component update logic as mentioned before |
 | HandleSwitch | The method that is called when a theme switch is invoked automatically or by a user. This is only called if ComponentNeedsUpdate returned true. You **may not** call this method on your own, unless you have a really solid explanation as to why you need this. |
 
