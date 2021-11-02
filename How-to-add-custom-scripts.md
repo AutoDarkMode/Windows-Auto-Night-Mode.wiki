@@ -15,7 +15,7 @@ Below there are some comments describing what each entry is for:
 Enabled: false
 Component:
 
-  # the maximum allowed time each script is allowed to run
+  # the maximum allowed time each script is allowed to run in milliseconds.
   TimeoutMillis: 10000
 
   Scripts:
