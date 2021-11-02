@@ -1,7 +1,7 @@
 This quick guide explains how to add custom scripts to Auto Dark Mode that trigger on light or dark theme switches respectively.
 Currently, this feature is meant to be set up using a yaml configuration file. 
 Rudimentary UI support will be added (enabling/disabling and opening of the config file via UI).
-We may eventually provide UI support for this at a later point. Please do not ask for UI support or an ETA.
+We may eventually provide full UI support for this at a later point. Please do not ask for UI support or an ETA.
 
 ### How do I find the scripts config file?
 - Open the Auto Dark Mode config folder (right click the tray icon and select "Open Config Directory" or go to the Settings page in the app and select "Open config folder".
