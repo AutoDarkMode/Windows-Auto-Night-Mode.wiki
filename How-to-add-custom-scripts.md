@@ -24,11 +24,11 @@ Component:
     Command: C:\Users\Mypath\MyExecutable.exe
 
     # The working directory is optional.
-    # You can leave this empty if you don't care about where your script is executed
+    # You can omit it if you don't care about where your script is executed
     WorkingDirectory: C:\Users\YourUserName\AppData\Roaming\AutoDarkMode
 
     # The arguments that are passed when the script is called for light and dark mode.
-    # Can also be empty, but both keys (ArgsLight: and ArgsDark:) have to be present
+    # They can be omitted as well if not needed.
     # You can either use flow style which is comma separated...
     ArgsLight: [--light, I am another light command]
     # ...or the normal syntax
@@ -42,6 +42,9 @@ Component:
       - /c
       - echo I am a light command
     ArgsDark: [/c, echo I am a dark command]
+
+  - Name: MyMinimalAppNoParameters
+    Command: C:\Users\MyUsername\test.exe
 ```
 
 Auto Dark Mode will then run the scripts when the theme switches or on the next timer tick if the configuration file was changed.
