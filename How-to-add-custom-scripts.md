@@ -24,10 +24,11 @@ Component:
     Command: C:\Users\Mypath\MyExecutable.exe
 
     # The working directory is optional.
-    # You can leave it out if you don't care about where your script is executed
+    # You can leave this empty if you don't care about where your script is executed
     WorkingDirectory: C:\Users\YourUserName\AppData\Roaming\AutoDarkMode
 
     # The arguments that are passed when the script is called for light and dark mode.
+    # Can also be empty, but both keys (ArgsLight: and ArgsDark:) have to be present
     # You can either use flow style which is comma separated...
     ArgsLight: [--light, I am another light command]
     # ...or the normal syntax
