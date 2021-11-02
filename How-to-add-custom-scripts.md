@@ -21,7 +21,8 @@ Component:
     # Command is the path to the executable, it can be something in your PATH, or a full file path
     Command: C:\Users\Mypath\MyExecutable.exe
 
-    # The working directory is optional, you can leave it out if you don't care about where your script is executed
+    # The working directory is optional.
+    # You can leave it out if you don't care about where your script is executed
     WorkingDirectory: C:\Users\YourUserName\AppData\Roaming\AutoDarkMode
 
     # The arguments that are passed when the script is called for light and dark mode.
