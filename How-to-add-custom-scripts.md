@@ -43,3 +43,6 @@ Component:
 
 Auto Dark Mode will then run the scripts when the theme switches or on the next timer tick if the configuration file was changed.
 It is possible to run any script, however please note that we will not provide support if you don't escape your arguments or command properly.
+
+### Output
+In the `service.log` file, Auto Dark Mode will show your script's error and standard output streams including all thrown exceptions by the process runner, should you be in need of debugging.
