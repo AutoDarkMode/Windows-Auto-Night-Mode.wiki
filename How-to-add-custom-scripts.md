@@ -41,3 +41,5 @@ Component:
     ArgsDark: [/c, echo I am a dark command]
 ```
 
+Auto Dark Mode will then run the scripts when the theme switches or on the next timer tick if the configuration file was changed.
+It is possible to run any script, however please note that we will not provide support if you don't escape your arguments or command properly.
