@@ -25,11 +25,13 @@ Available Status Codes are:
 | --dark | Forces dark theme and sets the GlobalState force flag. Only returns an ApiResponse with StatusCode.Ok or a StatusCode.Timeout |
 | --no-force | Resets the GlobalState force theme flag. Only returns an ApiResponse with StatusCode.Ok or a StatusCode.Timeout |
 | --check-for-update | Checks for updates silently <br/> ApiResponse with StatusCode.New if an update is available, <br/> StatusCode.Ok if no update is available <br/> StatusCode. Err if an error has occurred. <br/> Message carries the current version string <br/> Details carries a yaml serialized UpdateInfo object |
-| --check-for-update-notify| Checks for updates loudly (shows toast message)ApiResponse object as string with StatusCode.New if an update is available, <br/>StatusCode.Ok if no update is available <br/>StatusCode.Err if an error has occurred. <br/>StatusCode.UnsupportedOperation if ADM has been installed in all users mode <br/>StatusCode.Disabled if a manual update is required <br/> Message carries the current version string <br/> Details carries a yaml serialized UpdateInfo object |
+| --check-for-update-notify | Checks for updates loudly (shows toast message)ApiResponse object as string with StatusCode.New if an update is available, <br/>StatusCode.Ok if no update is available <br/>StatusCode.Err if an error has occurred. <br/>StatusCode.UnsupportedOperation if ADM has been installed in all users mode <br/>StatusCode.Disabled if a manual update is required <br/> Message carries the current version string <br/> Details carries a yaml serialized UpdateInfo object |
+| --check-for-downgrade-notify | Functions and returns the same as --check-for-update-notify, but instead checks if a downgrade from beta to stable is available |
 | --update | Invokes an update. this requires that CheckForUpdate has been run beforehand <br/> Returns an ApiResponse object as string with StatusCode.New if an update can be performed, <br/> StatusCode.UnsupportedOperation if ADM has been installed in all users mode <br/> StatusCode.Disabled if a manual update is required <br/> Returns any other status code if the update was not possible.|
 | --geolocator-is-updating | Checks if the geolocator is currently updating <br/>Returns an ApiResponse object as string withStatusCode.Ok if the locator is not updatingStatusCode.InProgress if the geolocator is currently updating |
 | --add-autostart | Add Auto Dark Mode to the autostart |
 | --remove-autostart| Removes Auto Dark Mode from the autostart |
+| --validate-autostart | Validates whether the autostart entries are set correctly |
 | --exit | Shuts down Auto Dark Mode |
 | --detect-monitors | Redetects monitors for setting a wallpaper |
 | --clean-monitors | Removes monitors from the config file that are no longer being used by Windows |
