@@ -22,11 +22,9 @@ Component:
   - Name: MyApp
     # Command is the path to the executable, it can be something in your PATH, or a full file path
     Command: C:\Users\Mypath\MyExecutable.exe
-
     # The working directory is optional.
     # You can omit it if you don't care about where your script is executed
     WorkingDirectory: C:\Users\YourUserName\AppData\Roaming\AutoDarkMode
-
     # The arguments that are passed when the script is called for light and dark mode.
     # They can be omitted as well if not needed.
     # You can either use flow style which is comma separated...
@@ -35,6 +33,8 @@ Component:
     ArgsDark: 
       - --dark
       - I am another dark command
+    # Specifies the allowed switch sources for better control when to run scripts
+    AllowedSources: [Any, TimeSwitchModule, BatteryStatus, SystemResume, Manual]
 
   - Name: MyOtherApp
     Command: cmd
@@ -49,6 +49,16 @@ Component:
 
 Auto Dark Mode will then run the scripts when the theme switches or on the next timer tick if the configuration file was changed.
 It is possible to run any script, however please note that we will not provide support if you don't escape your arguments or command properly.
+
+### Allowed Sources
+The script event handler is aware of which module within Auto Dark Mode performed the switch. You can use this to, for example, only run a script when the theme was switched due to sunrise or sunset, or only if a theme was switched manually.
+
+The different events are:
+- `Any` - permits all sources (default)
+- `TimeSwitchModule` - permits script run if source is the timed switch (sunrise/sunset)
+- `BatteryStatus` - permits script run if the source was due to a changing battery event
+- `SystemResume` - permits script run if the source was a system resume (wakeup from sleep)
+- `Manual` - permits script run if the source was a manual user-invoked event
 
 ### Output
 In the `service.log` file, Auto Dark Mode will show your script's error and standard output streams including all thrown exceptions by the process runner, should you be in need of debugging.
