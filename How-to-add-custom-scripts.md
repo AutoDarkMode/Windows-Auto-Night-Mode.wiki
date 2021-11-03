@@ -34,7 +34,7 @@ Component:
       - --dark
       - I am another dark command
     # Specifies the allowed switch sources for better control when to run scripts
-    AllowedSources: [Any, TimeSwitchModule, BatteryStatus, SystemResume, Manual]
+    AllowedSources: [Any, TimeSwitchModule, BatteryStatusChanged, SystemResume, Manual]
 
   - Name: MyOtherApp
     Command: cmd
@@ -56,7 +56,7 @@ The script event handler is aware of which module within Auto Dark Mode performe
 The different events are:
 - `Any` - permits all sources (default)
 - `TimeSwitchModule` - permits script run if source is the timed switch (sunrise/sunset)
-- `BatteryStatus` - permits script run if the source was due to a changing battery event
+- `BatteryStatusChanged` - permits script run if the source was due to a changing battery event
 - `SystemResume` - permits script run if the source was a system resume (wakeup from sleep)
 - `Manual` - permits script run if the source was a manual user-invoked event
 
