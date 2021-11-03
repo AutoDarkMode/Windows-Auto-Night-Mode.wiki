@@ -58,10 +58,10 @@ The script event handler is aware of which module within Auto Dark Mode performe
 
 The different events are:
 - `Any` - permits all sources (default)
-- `TimeSwitchModule` - permits script run if source is the timed switch (at sunrise/sunset)
-- `BatteryStatusChanged` - permits script run if the source was a battery charge state event
-- `SystemResume` - permits script run if the source was a system resume (wakeup from sleep)
-- `Manual` - permits script run if the source was a manual user-invoked event (force theme, in the UI, via shell)
+- `TimeSwitchModule` - permits script to run if the source is a timed switch (at sunrise/sunset)
+- `BatteryStatusChanged` - permits script to run if the source was a battery charge state event
+- `SystemResume` - permits script to run if the source was a system resume (wakeup from sleep)
+- `Manual` - permits script to run if the source was a manual user-invoked event (force theme, in the UI, via shell)
 
 ### Output
 In the `service.log` file, Auto Dark Mode will show your script's error and standard output streams including all thrown exceptions by the process runner, should you be in need of debugging.
