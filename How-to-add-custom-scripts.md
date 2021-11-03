@@ -48,7 +48,10 @@ Component:
 ```
 
 Auto Dark Mode will then run the scripts when the theme switches or on the next timer tick if the configuration file was changed.
-It is possible to run any script, however please note that we will not provide support if you don't escape your arguments or command properly.
+It is possible to run any script.
+
+**Please note that we will not provide support if your script doesn't work or if you don't escape your arguments or commands properly.**
+**The burden of proof that Auto Dark Mode is at fault if your script doesn't run is on you.**
 
 ### Allowed Sources
 The script event handler is aware of which module within Auto Dark Mode performed the switch. You can use this to, for example, only run a script when the theme was switched due to sunrise or sunset, or only if a theme was switched manually.
