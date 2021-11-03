@@ -54,7 +54,7 @@ It is possible to run any script.
 **The burden of proof that Auto Dark Mode is at fault if your script doesn't run is on you.**
 
 ### Allowed Sources
-The script event handler is aware of which module within Auto Dark Mode performed the switch. You can use this to, for example, only run a script when the theme was switched due to sunrise or sunset, or only if a theme was switched manually.
+The script event handler is aware of which module within Auto Dark Mode performed the switch. You can use this to, for example, only run a script when the theme was switched due at sunrise or sunset, or only if a theme was switched manually.
 
 The different events are:
 - `Any` - permits all sources (default)
