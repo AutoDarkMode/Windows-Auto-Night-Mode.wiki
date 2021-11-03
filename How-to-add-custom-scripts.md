@@ -60,7 +60,7 @@ The different events are:
 - `Any` - permits all sources (default)
 - `TimeSwitchModule` - permits script to run if the source is a timed switch (at sunrise/sunset)
 - `BatteryStatusChanged` - permits script to run if the source was a battery charge state event
-- `SystemResume` - permits script to run if the source was a system resume (wakeup from sleep)
+- `SystemResume` - permits script to run if the source was a system resume event (wakeup from sleep)
 - `Manual` - permits script to run if the source was a manual user-invoked event (force theme, in the UI, via shell)
 
 ### Output
