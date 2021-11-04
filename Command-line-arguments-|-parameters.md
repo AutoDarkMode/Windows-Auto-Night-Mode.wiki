@@ -1,3 +1,8 @@
+## Usage
+```AutoDarkModeShell.exe [--<command>] [(optional) timeout-value]``` 
+
+## Documentation
+
 All commands return a response, containing:
 - a StatusCode 
 - a message (optional)
