@@ -3,11 +3,11 @@ Currently, this feature is meant to be set up using a yaml configuration file.
 Rudimentary UI support will be added (enabling/disabling and opening of the config file via UI).
 We may eventually provide full UI support for this at a later point. Please do not ask for UI support or an ETA.
 
-### How do I find the scripts config file?
+## How do I find the scripts config file?
 - Open the Auto Dark Mode config folder (right click the tray icon and select "Open Config Directory" or go to the Settings page in the app and select "Open config folder"). 
 - Open the `scripts.yaml` file. 
 
-### Guide
+## Guide
 Once you open the file with your favorite editor, you will see an already defined example.
 Below there are some comments describing what each entry is for:
 ```yaml
@@ -63,5 +63,5 @@ The different events are:
 - `SystemResume` - permits script to run if the source was a system resume event (wakeup from sleep)
 - `Manual` - permits script to run if the source was a manual user-invoked event (force theme, in the UI, via shell)
 
-### Output
+## Output
 In the `service.log` file, Auto Dark Mode will show your script's error and standard output streams including all thrown exceptions by the process runner, should you be in need of debugging.
