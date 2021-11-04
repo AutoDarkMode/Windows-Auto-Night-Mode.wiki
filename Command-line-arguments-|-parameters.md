@@ -1,4 +1,8 @@
 ## Usage
+The shell has an interactive mode which can be used by starting the executable without command line parameters.
+Calling the shell with arguments will execute the command immediately.
+
+Syntax: 
 ```AutoDarkModeShell.exe [--<command>] [(optional) timeout-value]``` 
 
 ## Documentation
