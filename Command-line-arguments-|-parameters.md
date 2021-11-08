@@ -42,6 +42,8 @@ Available Status Codes are:
 | --remove-autostart| Removes Auto Dark Mode from the autostart |
 | --validate-autostart | Validates whether the autostart entries are set correctly |
 | --exit | Shuts down Auto Dark Mode |
+| --restart | Restarts the Auto Dark Mode service |
+
 | --detect-monitors | Redetects monitors for setting a wallpaper |
 | --clean-monitors | Removes monitors from the config file that are no longer being used by Windows |
 | --update-failed | Sends a notification to the user that the update process failed. This is only intended to be used by the updater |
