@@ -7,6 +7,8 @@ We may eventually provide full UI support for this at a later point. Please do n
 - Open the Auto Dark Mode config folder (right click the tray icon and select "Open Config Directory" or go to the Settings page in the app and select "Open config folder"). 
 - Open the `scripts.yaml` file. 
 
+Note: If you mess up your scripts.yaml file, you can delete it and restart the service. That will create a new file.
+
 ## Guide
 Once you open the file with your favorite editor, you will see an already defined example.
 Below there are some comments describing what each entry is for:
