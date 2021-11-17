@@ -37,7 +37,7 @@ They must be placed in `AutoDarkModeSvc\SwichComponents\Addons`
  class MyComponentSwitch : BaseComponent<object> 
  {
     // if you need a constructor, call it like this
-    public MyComponentSwitch() : base() { //your code here }
+    public MyComponentSwitch() : base() { /*your code here*/ }
     public override bool ThemeHandlerCompatibility => false;
 
     // see below for more detailed description
