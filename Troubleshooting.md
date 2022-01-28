@@ -8,3 +8,7 @@ If you have an issue with Auto Dark Mode X, please try the following things firs
 - Verify that the Autostart entry is not disabled in Windows (Auto Dark Mode will warn you about this)
 
 If the toggle switch is "Off", please re-enable it. If the path does not match, you can click on the "Refresh Autostart" button to refresh the entry.
+
+## Auto Dark Mode randomly activates dark mode on laptops!
+
+You need to disable "Enable dark mode when device is unplugged" at Switch Modes-Settings. 
