@@ -11,4 +11,5 @@ If the toggle switch is "Off", please re-enable it. If the path does not match, 
 
 ## Auto Dark Mode randomly activates dark mode on laptops!
 
-You need to disable "Enable dark mode when device is unplugged" at Switch Modes-Settings. 
+You need to disable "Enable dark mode when device is unplugged" in Switch Modes-Settings.
+This issue is caused by OEM driver which tries to limit the battery charge to extend battery lifetime.  
