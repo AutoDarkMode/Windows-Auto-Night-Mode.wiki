@@ -3,7 +3,7 @@ The shell has an interactive mode which can be used by starting the executable w
 Calling the shell with arguments will execute the command immediately.
 
 Syntax: 
-```AutoDarkModeShell.exe [--<command>] [(optional) timeout-value]``` 
+```AutoDarkModeShell.exe [--<command>] [(optional) timeout-value] [(optional) --and-launch-service]``` 
 
 ## Documentation
 
