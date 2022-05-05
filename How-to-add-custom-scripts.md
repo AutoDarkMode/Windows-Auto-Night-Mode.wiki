@@ -16,10 +16,6 @@ Below there are some comments describing what each entry is for:
 # If you want to make use of the scripts feature, set this to true
 Enabled: false
 Component:
-
-  # the maximum allowed time each script is allowed to run in milliseconds.
-  TimeoutMillis: 10000
-
   Scripts:
   - Name: MyApp
     # Command is the path to the executable, it can be something in your PATH, or a full file path
@@ -37,6 +33,9 @@ Component:
       - I am another dark command
     # Specifies the allowed switch sources for better control when to run scripts
     AllowedSources: [Any, TimeSwitchModule, BatteryStatusChanged, SystemResume, Manual]
+    
+    # the maximum allowed time each script is allowed to run in milliseconds. Default is 10000 if omitted
+    TimeoutMillis: 10000
 
   - Name: MyOtherApp
     Command: cmd
