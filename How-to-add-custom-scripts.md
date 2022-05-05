@@ -33,7 +33,6 @@ Component:
       - I am another dark command
     # Specifies the allowed switch sources for better control when to run scripts
     AllowedSources: [Any, TimeSwitchModule, BatteryStatusChanged, SystemResume, Manual]
-    
     # the maximum allowed time each script is allowed to run in milliseconds. Default is 10000 if omitted
     TimeoutMillis: 10000
 
