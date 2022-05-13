@@ -53,7 +53,7 @@ Component:
     Command: C:\Users\MyUsername\test.exe
 ```
 
-Each arguments in `ArgsLight` or `ArgsDark` is wrapped with `""` by default.
+Each argument in `ArgsLight` or `ArgsDark` is wrapped with `""` by default.
 
 Auto Dark Mode will then run the scripts when the theme switches or on the next timer tick if the configuration file was changed.
 It is possible to run any script.
