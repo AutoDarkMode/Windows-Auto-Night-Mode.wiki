@@ -38,8 +38,8 @@ Component:
 
   - Name: Powershell Example
     Command: powershell 
-    ArgsLight: [C:\Users\User\AppData\Roaming\AutoDarkMode\test.ps1, -message 'Hello World!' -emotion 'happy']
-    ArgsDark: [C:\Users\User\AppData\Roaming\AutoDarkMode\test.ps1, -message 'Hello World!' -emotion 'happy']
+    ArgsLight: [C:\test.ps1, -message light -emotion 'happy']
+    ArgsDark: [C:\test.ps1, -message dark -emotion 'happy']
     AllowedSources: [Any]
 
   - Name: MyOtherApp
