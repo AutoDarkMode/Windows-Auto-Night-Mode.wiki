@@ -36,6 +36,12 @@ Component:
     # the maximum allowed time each script is allowed to run in milliseconds. Default is 10000 if omitted
     TimeoutMillis: 10000
 
+  - Name: Powershell
+    Command: powershell 
+    ArgsLight: [C:\Users\User\AppData\Roaming\AutoDarkMode\test.ps1, -message 'Hello World!' -emotion 'happy']
+    ArgsDark: [C:\Users\User\AppData\Roaming\AutoDarkMode\test.ps1, -message 'Hello World!' -emotion 'happy']
+    AllowedSources: [Any]
+
   - Name: MyOtherApp
     Command: cmd
     ArgsLight: 
