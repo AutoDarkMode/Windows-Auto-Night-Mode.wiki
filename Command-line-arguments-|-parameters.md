@@ -30,8 +30,10 @@ Available Status Codes are:
 | --------- | ----------- |
 | --switch | Invokes a theme switch based on time. Only returns an ApiResponse with StatusCode.Ok or a StatusCode.Timeout |
 | --swap | Swaps the current theme and postpones automatic theme switching until the next interval |
-| --light | Forces light theme and sets the GlobalState force flag. Only returns an ApiResponse with StatusCode.Ok or a StatusCode.Timeout|
-| --dark | Forces dark theme and sets the GlobalState force flag. Only returns an ApiResponse with StatusCode.Ok or a StatusCode.Timeout |
+| --light | Requests Auto Dark Mode to switch to the light theme and pauses automatic switching once. Only returns an ApiResponse with StatusCode.Ok or a StatusCode.Timeout|
+| --dark | Requests Auto Dark Mode to switch to the dark theme and pauses automatic switching once Only returns an ApiResponse with StatusCode.Ok or a StatusCode.Timeout |
+| --force-light | Forces light theme and sets the GlobalState force flag. Only returns an ApiResponse with StatusCode.Ok or a StatusCode.Timeout|
+| --force-dark | Forces dark theme and sets the GlobalState force flag. Only returns an ApiResponse with StatusCode.Ok or a StatusCode.Timeout |
 | --no-force | Resets the GlobalState force theme flag. Only returns an ApiResponse with StatusCode.Ok or a StatusCode.Timeout |
 | --check-for-update | Checks for updates silently <br/> ApiResponse with StatusCode.New if an update is available, <br/> StatusCode.Ok if no update is available <br/> StatusCode. Err if an error has occurred. <br/> Message carries the current version string <br/> Details carries a yaml serialized UpdateInfo object |
 | --check-for-update-notify | Checks for updates loudly (shows toast message)ApiResponse object as string with StatusCode.New if an update is available, <br/>StatusCode.Ok if no update is available <br/>StatusCode.Err if an error has occurred. <br/>StatusCode.UnsupportedOperation if ADM has been installed in all users mode <br/>StatusCode.Disabled if a manual update is required <br/> Message carries the current version string <br/> Details carries a yaml serialized UpdateInfo object |
