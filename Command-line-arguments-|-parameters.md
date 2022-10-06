@@ -29,7 +29,7 @@ Available Status Codes are:
 | Parameter | Description |
 | --------- | ----------- |
 | --switch | Invokes a theme switch based on time. Only returns an ApiResponse with StatusCode.Ok or a StatusCode.Timeout |
-| --swap | Basically useless currently, needs rework |
+| --swap | Swaps the current theme and postpones automatic theme switching until the next interval |
 | --light | Forces light theme and sets the GlobalState force flag. Only returns an ApiResponse with StatusCode.Ok or a StatusCode.Timeout|
 | --dark | Forces dark theme and sets the GlobalState force flag. Only returns an ApiResponse with StatusCode.Ok or a StatusCode.Timeout |
 | --no-force | Resets the GlobalState force theme flag. Only returns an ApiResponse with StatusCode.Ok or a StatusCode.Timeout |
