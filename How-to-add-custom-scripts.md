@@ -71,6 +71,9 @@ The different events are:
 - `BatteryStatusChanged` - permits script to run if the source was a battery charge state event
 - `SystemResume` - permits script to run if the source was a system resume event (wakeup from sleep)
 - `Manual` - permits script to run if the source was a manual user-invoked event (force theme, in the UI, via shell)
+- `ExternalThemeSwitch` permits script to run if the source is an external switch not invoked by ADM
+- `Startup` permits script to run if the source is the first switch when ADM starts up
+- `SystemUnlock` permit script to run if the source it a system unlock event
 
 ## Output
 In the `service.log` file, Auto Dark Mode will show your script's error and standard output streams including all thrown exceptions by the process runner, should you be in need of debugging.
