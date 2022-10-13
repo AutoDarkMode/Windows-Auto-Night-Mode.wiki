@@ -74,6 +74,7 @@ The different events are:
 - `ExternalThemeSwitch` permits script to run if the source is an external switch not invoked by ADM
 - `Startup` permits script to run if the source is the first switch when ADM starts up
 - `SystemUnlock` permit script to run if the source it a system unlock event
+- `Api` permit script to run if the source is a theme swap or force via the shell
 
 ## Output
 In the `service.log` file, Auto Dark Mode will show your script's error and standard output streams including all thrown exceptions by the process runner, should you be in need of debugging.
