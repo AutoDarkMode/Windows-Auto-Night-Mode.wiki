@@ -76,5 +76,7 @@ The different events are:
 - `SystemUnlock` - permit script to run if the source it a system unlock event
 - `Api` - permit script to run if the source is a theme swap, force or explicit theme set (light or dark) via the shell
 
+When in doubt, you can always check the switch source by opening the log file and looking for the ThemeManager event. It always includes the switch source.
+
 ## Output
 In the `service.log` file, Auto Dark Mode will show your script's error and standard output streams including all thrown exceptions by the process runner, should you be in need of debugging.
