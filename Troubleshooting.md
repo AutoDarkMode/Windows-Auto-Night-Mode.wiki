@@ -1,5 +1,8 @@
 If you have an issue with Auto Dark Mode X, please try the following things first before opening an issue:
 
+## Check the list of known limitations
+https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/wiki/Known-limitations
+
 ## My Auto Dark Mode is not starting with Windows!
 
 - Open the Auto Dark Mode App, go to "Settings" and scroll down to the Autostart section.
