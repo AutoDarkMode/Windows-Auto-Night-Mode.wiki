@@ -3,9 +3,8 @@ Here you can find a list of limitations and issues we are aware of that may or m
 ### Known limitations with chance of fixing in the future:
 - Wallpapers may not update correctly for single monitor systems that use virtual desktops
 
-### Known limitations of unfixable things:
+### Known limitations of things that have little chance of fixing:
 
-## Known limitations:
 - (Windows issue) Spotlight wallpaper will not work. There is no support for them in Windows themes yet.
 - (Windows issue) Taskbar may sometimes not update properly until the Windows key is pressed.
 - (Windows issue) Explorer text sometimes not updating correctly.
