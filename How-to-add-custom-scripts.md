@@ -73,7 +73,7 @@ The different events are:
 - `Manual` - permits script to run if the source was a manual user-invoked event (hotkeys, notifications, in the UI, via shell on `--switch`)
 - `ExternalThemeSwitch` - permits script to run if the source is an external switch not invoked by ADM
 - `Startup` - permits script to run if the source is the first switch when ADM starts up
-- `SystemUnlock` - permit script to run if the source it a system unlock event
+- `SystemUnlock` - permit script to run if the source is a system unlock event
 - `Api` - permit script to run if the source is a theme swap, force or explicit theme set (light or dark) via the shell
 
 When in doubt, you can always check the switch source by opening the log file and looking for the ThemeManager event. It always includes the switch source.
