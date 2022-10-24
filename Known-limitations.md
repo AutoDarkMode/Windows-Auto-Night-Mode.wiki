@@ -1,5 +1,9 @@
 Here you can find a list of limitations and issues we are aware of that may or may not be fixed in the future:
 
+### Behavior that is normal and not a bug:
+- Changing the offset of night light right after it activated may cause the theme to switch back as the switch time is moved to the past. We are only able to detect if Night light is on or off, and when it has switched while ADM was running.
+- When switchiing to or from daylight savings time, it may take up to 24 hours to update, as that is the internal update rate of the location module
+
 ### Known limitations with chance of fixing in the future:
 - Wallpapers may not update correctly for single monitor systems that use virtual desktops
 
