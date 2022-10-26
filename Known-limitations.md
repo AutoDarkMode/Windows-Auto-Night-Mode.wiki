@@ -1,7 +1,8 @@
 Here you can find a list of limitations and issues we are aware of that may or may not be fixed in the future:
 
 ### Behavior that is normal and not a bug:
-- Changing the offset of night light right after it activated may cause the theme to switch back as the switch time is moved to the past. We are only able to detect if Night light is on or off, and when it has switched while ADM was running.
+- Changing the offset of night light right after it activated may cause the theme to switch back as the switch time is moved to the past. 
+  We are only able to detect if night light is on or off and when it changes state.
 - When switchiing to or from daylight savings time, it may take up to 24 hours to update, as that is the internal update rate of the location module
 
 ### Known limitations with chance of fixing in the future:
@@ -10,7 +11,7 @@ Here you can find a list of limitations and issues we are aware of that may or m
 ### Known limitations of things that have little chance of fixing:
 
 - (Windows issue) Spotlight wallpaper will only work when using classic mode, not with the "pick a theme" option. There are no settings in the theme files yet for spotlight.
-- (Windows issue) Taskbar, Explorer and start menu are occasionally not updating properly. Close and open the window or press the windows key to fix it.
+- (Windows issue) Taskbar, Explorer and start menu are occasionally not updating properly. This may include text and background color. Close and open the window or press the windows key to fix it.
 - (Windows issue) The loading splash-screen color of UWP-native is not updating correctly.
 - (Windows issue) Windows 11 22H2 - changes made to "enable accent color for titlebars and window borders" will only show up after a full theme switch instead of right away
 - When you don't use Auto Dark Mode to switch your apps theme while having the auto switch notifications enabled, the following limitation applies: Starting the service and choosing to postpone the theme immediately will cause theme changes via our GUI to instantly trigger a full theme switch, disregarding postpone status. After this switch has performed, all future occasions of this scenario will function as expected.
