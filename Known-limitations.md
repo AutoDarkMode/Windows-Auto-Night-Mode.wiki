@@ -25,4 +25,4 @@ Here you can find a list of limitations for the latest ADM Version **10.3.0.82**
 #### Related to Auto Dark Mode
 
 - Mica in the app only works when titlebar colors are disabled and only on Windows 11 22H2 and up.
-- When you don't use Auto Dark Mode to switch your apps theme while having the auto switch notifications enabled, the following limitation applies: Starting the service and choosing to postpone the theme immediately will cause theme changes via our GUI to instantly trigger a full theme switch, disregarding postpone status. After this switch has performed, all future occasions of this scenario will function as expected.
+- When you don't use Auto Dark Mode to switch your apps theme while having the auto switch notifications enabled, the following limitation applies: Starting the service and choosing to postpone the theme immediately will cause theme changes via our GUI to instantly trigger a full theme switch, disregarding postpone status. After this switch has been performed, all future occasions of this scenario will function as expected.
