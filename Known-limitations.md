@@ -12,7 +12,7 @@ Here you can find a list of limitations for the latest ADM Version **10.3.0.82**
 
 #### Related to Windows
 - Windows 11 22H2 builds 22621.674 and earlier might encounter more theme switching glitches. Install **[KB5019509](https://support.microsoft.com/en-us/topic/october-18-2022-kb5019509-os-build-22621-675-out-of-band-4fdf3458-148a-46bd-b163-ecb93c282726)** to improve theme switching reliability.
-- Spotlight wallpaper will only work when using classic mode, not with the "pick a theme" option. There are no settings in the theme files yet for spotlight. As a result, spotlight may sometimes randomly deactivate and show a wrong / black wallpaper.
+- Spotlight wallpaper will only work when using classic mode, not with the "pick a theme" option. There are no settings in the theme files yet for spotlight. As a result, spotlight may sometimes randomly deactivate and show a wrong or a solid black wallpaper.
 - Taskbar, Explorer and start menu are occasionally not updating properly. This may include text and background color. Close and open the window or press the windows key to fix it.
 - The loading splash-screen color of UWP-native is not updating correctly.
 - Windows 11 22H2 - changes made to "enable accent color for titlebars and window borders" will only show up after a full theme switch instead of right away
