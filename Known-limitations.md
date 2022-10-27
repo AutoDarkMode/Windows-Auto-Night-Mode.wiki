@@ -15,4 +15,5 @@ Here you can find a list of limitations and issues we are aware of that may or m
 - (Windows issue) The loading splash-screen color of UWP-native is not updating correctly.
 - (Windows issue) Windows 11 22H2 - changes made to "enable accent color for titlebars and window borders" will only show up after a full theme switch instead of right away
 - When you don't use Auto Dark Mode to switch your apps theme while having the auto switch notifications enabled, the following limitation applies: Starting the service and choosing to postpone the theme immediately will cause theme changes via our GUI to instantly trigger a full theme switch, disregarding postpone status. After this switch has performed, all future occasions of this scenario will function as expected.
-- Negative offsets for the Windows Night Light mode are not permitted
+- Negative offsets for the Windows Night Light mode are not permitted.
+- Mica in the app only works when titlebar colors are disabled and only on Windows 11 22H2 and up.
