@@ -9,11 +9,15 @@ Here you can find a list of limitations for the latest ADM Version (10.3.0.82), 
 - Wallpapers may not update correctly for single monitor systems that use virtual desktops
 
 ### Known limitations of things that have little chance of fixing:
-- (Windows issue) Windows 11 22H2 builds 22621.674 and earlier might encounter more theme switching glitches. Install KB5019509 to improve theme switching reliability.
-- (Windows issue) Spotlight wallpaper will only work when using classic mode, not with the "pick a theme" option. There are no settings in the theme files yet for spotlight. As a result, spotlight may sometimes randomly deactivate and show a wrong / black wallpaper.
-- (Windows issue) Taskbar, Explorer and start menu are occasionally not updating properly. This may include text and background color. Close and open the window or press the windows key to fix it.
-- (Windows issue) The loading splash-screen color of UWP-native is not updating correctly.
-- (Windows issue) Windows 11 22H2 - changes made to "enable accent color for titlebars and window borders" will only show up after a full theme switch instead of right away
+
+#### Related to Windows
+- Windows 11 22H2 builds 22621.674 and earlier might encounter more theme switching glitches. Install **[KB5019509](https://support.microsoft.com/en-us/topic/october-18-2022-kb5019509-os-build-22621-675-out-of-band-4fdf3458-148a-46bd-b163-ecb93c282726)** to improve theme switching reliability.
+- Spotlight wallpaper will only work when using classic mode, not with the "pick a theme" option. There are no settings in the theme files yet for spotlight. As a result, spotlight may sometimes randomly deactivate and show a wrong / black wallpaper.
+- Taskbar, Explorer and start menu are occasionally not updating properly. This may include text and background color. Close and open the window or press the windows key to fix it.
+- The loading splash-screen color of UWP-native is not updating correctly.
+- Windows 11 22H2 - changes made to "enable accent color for titlebars and window borders" will only show up after a full theme switch instead of right away
+
+#### Related to Auto Dark Mode
 - When you don't use Auto Dark Mode to switch your apps theme while having the auto switch notifications enabled, the following limitation applies: Starting the service and choosing to postpone the theme immediately will cause theme changes via our GUI to instantly trigger a full theme switch, disregarding postpone status. After this switch has performed, all future occasions of this scenario will function as expected.
 - Negative offsets for the Windows Night Light mode are not permitted.
 - Mica in the app only works when titlebar colors are disabled and only on Windows 11 22H2 and up.
