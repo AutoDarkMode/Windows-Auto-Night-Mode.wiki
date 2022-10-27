@@ -3,7 +3,7 @@ Here you can find a list of limitations for the latest ADM Version **10.3.0.82**
 ### Behavior that is normal and not a bug:
 - Changing the offset of night light right after it activated may cause the theme to switch back as the switch time is moved to the past.<br/>
   We are only able to detect if night light turns on or off and the time when it changes state at the moment.
-- When switching to or from daylight savings time, it may take up to 24 hours to update, as that is the internal update rate of the location module
+- When switching to or from daylight savings time, it may take up to 24 hours to update geopos-based suntimes, as that is the internal update rate of the location module
 
 ### Known limitations with chance of fixing in the future:
 - Wallpapers may not update correctly for single monitor systems that use virtual desktops
