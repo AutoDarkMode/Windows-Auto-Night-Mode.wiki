@@ -1,4 +1,4 @@
-Here you can find a list of limitations for the latest ADM Version **10.3.0.82**, as well as issues we are aware of that may or may not be fixed in the future:
+Here you can find a list of limitations for the latest ADM Version **10.3.0.85**, as well as issues we are aware of that may or may not be fixed in the future:
 
 ### Behavior that is normal and not a bug:
 - Changing the offset of night light right after it activated may cause the theme to switch back as the switch time is moved to the past.<br/>
