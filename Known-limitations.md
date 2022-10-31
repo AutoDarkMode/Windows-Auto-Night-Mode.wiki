@@ -19,7 +19,7 @@ Here you can find a list of limitations for the latest ADM Version **10.3.0.85**
 ##### General
 - Spotlight wallpaper will only work when using classic mode, not with the "pick a theme" option. There are no settings in the theme files yet for spotlight. As a result, spotlight may sometimes randomly deactivate and show a wrong or a solid black wallpaper.
 - Taskbar, Explorer and the Start menu are occasionally not updating properly. This may include text and the window background color. Close and open the window or press the windows key to fix it.
-- The loading splash-screen color of UWP-native is not updating correctly.
+- The loading splash-screen color of UWP/native Windows Apps is not updating correctly.
 - Negative offsets for the Windows Night Light mode are not permitted.
 
 #### Related to Auto Dark Mode
