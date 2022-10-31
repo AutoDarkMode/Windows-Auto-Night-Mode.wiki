@@ -5,10 +5,10 @@ Here you can find a list of limitations for the latest ADM Version **10.3.0.85**
   We are only able to detect if night light turns on or off and the time when it changes state at the moment.
 - When switching to or from daylight savings time, it may take up to 24 hours to update geopos-based suntimes, as that is the internal update rate of the location module
 
-## Known limitations with chance of fixing in the future:
+## Known limitations with chance of fixing in the future
 - Wallpapers may not update correctly for single monitor systems that use virtual desktops
 
-## Known limitations of things that have little chance of fixing:
+## Known limitations of things that have little chance of fixing
 
 #### Related to Windows
 
