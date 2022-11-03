@@ -117,9 +117,9 @@ If a setting in the configuration changes that affects the component, you would 
 ### Logging
 The component has an NLog Logger available to use, reachable via
 - `Logger.Info(string message)` or `Logger.Info(Exception ex, string message)` for info messages
-- `Logger.Warn(string message)` or `Logger.Info(Exception ex, string message)` for warning that are non critical
-- `Logger.Error(string message)` or `Logger.Info(Exception ex, string message)` for errors
-- `Logger.Debug(string message)` or `Logger.Info(Exception ex, string message)` for debugging purposes (not shown in prod by default)
+- `Logger.Warn(string message)` or `Logger.Warn(Exception ex, string message)` for warning that are non critical
+- `Logger.Error(string message)` or `Logger.Error(Exception ex, string message)` for errors
+- `Logger.Debug(string message)` or `Logger.Debug(Exception ex, string message)` for debugging purposes (not shown in prod by default)
 
 You should also call `Logger.Info` at the end of `HandleSwitch`, including 
 - what the theme is now
