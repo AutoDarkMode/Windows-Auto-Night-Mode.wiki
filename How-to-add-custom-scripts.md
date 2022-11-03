@@ -3,6 +3,10 @@ Currently, this feature is meant to be set up using a yaml configuration file.
 Rudimentary UI support will be added (enabling/disabling and opening of the config file via UI).
 We may eventually provide full UI support for this at a later point. Please do not ask for UI support or an ETA.
 
+## Are there any ready-to-use scripts available?
+Please check our GitHub Discussions scripts section and look for a green scripts tag:
+https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/discussions/categories/custom-scripts
+
 ## How do I find the scripts config file?
 - Open the Auto Dark Mode config folder (right click the tray icon and select "Open Config Directory" or go to the Settings page in the app and select "Open config folder"). 
 - Open the `scripts.yaml` file. 
