@@ -138,7 +138,7 @@ Example:
 - with settings: `internal class MyComponentSwitch : BaseComponent<MyComponentSwitchSettings>`
 - without settings: `internal class WallpaperSwitch : BaseComponent<object>`
 
-All settings objects must be placed in `AutoDarkModeConfig\ComponentSettings\Addons` (create directory if doesn't exist).
+All settings objects must be placed in `AutoDarkModeLib\ComponentSettings\Addons` (create directory if doesn't exist).
 
 A settings object inherits from either `BaseSettings` or `BaseSettingsEnabled`, if the component needs to be enabled by default. Please only use the latter if a prior agreement with the maintainers was reached.
 
