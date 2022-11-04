@@ -9,6 +9,9 @@ https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/discussions/categories/c
 
 ## How do I find the scripts config file?
 - Open the Auto Dark Mode App, navigate to the Scripts section and click "Open script config"
+
+Alternatively you may
+
 - Open the Auto Dark Mode config folder (right click the tray icon and select "Open Config Directory" or go to the Settings page in the app and select "Open config folder"). 
 - Open the `scripts.yaml` file. 
 
