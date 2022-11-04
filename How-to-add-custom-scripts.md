@@ -1,7 +1,7 @@
 This quick guide explains how to add custom scripts to Auto Dark Mode that trigger on light or dark theme switches respectively.
 Currently, this feature is meant to be set up using a yaml configuration file. 
 Rudimentary UI is available (enabling/disabling and opening of the config file via UI).
-We may eventually provide full UI support for this at a later point. Please do not ask for UI support or an ETA.
+We may eventually provide full UI support for this at a later point. Please do not ask for an ETA.
 
 ## Are there any ready-to-use scripts available?
 Please check our GitHub Discussions scripts section and look for a green scripts tag:
