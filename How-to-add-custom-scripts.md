@@ -8,7 +8,7 @@ Please check our GitHub Discussions scripts section and look for a green scripts
 https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/discussions/categories/custom-scripts
 
 ## How do I find the scripts config file?
-- Open the Auto Dark Mode App, navigate to the Scripts section and click "Open script config"
+Open the Auto Dark Mode App, navigate to the Scripts section and click "Open script config".
 
 Alternatively you may
 
