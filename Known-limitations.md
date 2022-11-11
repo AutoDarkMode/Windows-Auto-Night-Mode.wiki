@@ -13,7 +13,7 @@ Here you can find a list of limitations for the latest ADM Version **10.3.1.9**,
 #### Related to Windows
 
 ##### General
-- **Taskbar, Tray, Explorer and the Start menu are occasionally not updating their theme properly. This may include text and window elements/ background color.** Close and open the window or press the windows key to fix it.
+- **Taskbar, Tray, Explorer and the Start menu are occasionally not updating their theme properly. This may include text and window elements / background color.** Close and open the window or press the windows key to fix it.
 - Spotlight wallpaper will only work when using classic mode, not with the "pick a theme" option. There are no settings in the theme files yet for spotlight. As a result, spotlight may sometimes randomly deactivate and show a wrong or a solid black wallpaper.
 - Roamed themes may cause wallpapers and Windows/Apps system theme switch to malfunction.
 - The loading splash-screen color of UWP/native Windows Apps is not updating correctly.
