@@ -20,7 +20,7 @@ Here you can find a list of limitations for the latest ADM Version **10.3.1.9**,
 - Negative offsets for the Windows Night Light mode are not permitted.
 
 ##### Windows 11 22H2
-- Builds 22621.674 and earlier might encounter more theme switching glitches. Install **[KB5019509](https://support.microsoft.com/en-us/topic/october-18-2022-kb5019509-os-build-22621-675-out-of-band-4fdf3458-148a-46bd-b163-ecb93c282726)** or newer to improve theme switching reliability.
+- Builds 22621.674 and earlier might encounter more theme switching glitches. Please use Windows Update to update to a newer version to improve theme switching reliability.
 - Changes made to "enable accent color for titlebars and window borders" will only show up after a full theme switch instead of right away
 
 ##### Windows 10 21H1 and older
