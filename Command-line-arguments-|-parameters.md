@@ -2,7 +2,7 @@
 The shell has an interactive mode which can be used by starting the executable without command line parameters.
 Calling the shell with arguments will execute the command immediately.
 
-The Shell executable resides in the same directory as `AutoDarkModeApp.exe` and `AutoDarkModeService.exe`
+The Shell executable resides in the same directory as `AutoDarkModeApp.exe` and `AutoDarkModeService.exe`.
 
 Syntax: 
 ```AutoDarkModeShell.exe [--<command>] [(optional) timeout-value] [(optional) --and-launch-service]``` 
