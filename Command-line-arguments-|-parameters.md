@@ -34,11 +34,11 @@ Available Status Codes are:
 | --switch | Invokes a theme switch based on time. Only returns an ApiResponse with StatusCode.Ok or a StatusCode.Timeout |
 | --swap | Swaps the current theme and postpones automatic theme switching until the next interval |
 | --light | Requests Auto Dark Mode to switch to the light theme and pauses automatic switching once. Only returns an ApiResponse with StatusCode.Ok or a StatusCode.Timeout|
-| --dark | Requests Auto Dark Mode to switch to the dark theme and pauses automatic switching once Only returns an ApiResponse with StatusCode.Ok or a StatusCode.Timeout |
+| --dark | Requests Auto Dark Mode to switch to the dark theme and pauses automatic switching once. Only returns an ApiResponse with StatusCode.Ok or a StatusCode.Timeout |
 | --force-light | Forces light theme and sets the GlobalState force flag. Only returns an ApiResponse with StatusCode.Ok or a StatusCode.Timeout|
 | --force-dark | Forces dark theme and sets the GlobalState force flag. Only returns an ApiResponse with StatusCode.Ok or a StatusCode.Timeout |
 | --no-force | Resets the GlobalState force theme flag. Only returns an ApiResponse with StatusCode.Ok or a StatusCode.Timeout |
-| --delay-by X | Delays the theme switch by a user set amount passed as additional parameter in minutes. Returns an ApiResponse with StatusCode.Ok, StatusCode.err if a parameter is invalid or a StatusCode.Timeout |
+| --delay-by X | Delays the theme switch by a user set amount passed as additional parameter in minutes. Returns an ApiResponse with StatusCode.Ok, StatusCode.Err if a parameter is invalid or a StatusCode.Timeout |
 | --toggle-skip-next | Toggles skipping the next pending theme switch off or on. <br/>Returns an APIResponse with StatusCode.Ok or a StatusCode.Timeout and a message with true or false to indicate whether skipping is enabled or disabled
 | --clear-postpone-queue | Removes all user-clearable postpones from the queue and resumes theme switching. Only returns StatusCode.Ok or StatusCode.Timeout |
 | --check-for-update | Checks for updates silently <br/> ApiResponse with StatusCode.New if an update is available, <br/> StatusCode.Ok if no update is available <br/> StatusCode. Err if an error has occurred. <br/> Message carries the current version string <br/> Details carries a yaml serialized UpdateInfo object |
