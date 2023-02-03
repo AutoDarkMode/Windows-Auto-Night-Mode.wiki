@@ -1,4 +1,4 @@
-Here you can find a list of limitations for the latest ADM Version **10.3.1.11**, as well as issues we are aware of that may or may not be fixed in the future:
+Here you can find a list of limitations for the latest ADM Version **10.3.2.21**, as well as issues we are aware of that may or may not be fixed in the future:
 
 ## Behavior that is normal and not a bug
 - Changing the offset of night light right after it activated may cause the theme to switch back as the switch time is moved to the past.<br/>
@@ -21,7 +21,6 @@ Here you can find a list of limitations for the latest ADM Version **10.3.1.11**
 
 ##### Windows 11 22H2
 - Builds 22621.674 and earlier might encounter more theme switching glitches. Please use Windows Update to update to a newer version to improve theme switching reliability.
-- Changes made to "enable accent color for titlebars and window borders" will only show up after a full theme switch instead of right away
 
 ##### Windows 10 21H1 and older
 - The ignore feature on the "Pick a theme" page will not work.
