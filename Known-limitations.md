@@ -14,13 +14,13 @@ Here you can find a list of limitations for the latest ADM Version **10.3.2.21**
 
 ##### General
 - **Taskbar, Tray, Explorer and the Start menu are occasionally not updating their theme properly. This may include text and window elements / background color.** Close and open the window or press the windows key to fix it.
-- Spotlight wallpaper will only work when using classic mode, not with the "pick a theme" option. There are no settings in the theme files yet for spotlight. As a result, spotlight may sometimes randomly deactivate and show a wrong or a solid black wallpaper.
 - Roamed themes may cause wallpapers and Windows/Apps system theme switch to malfunction.
 - The loading splash-screen color of UWP/native Windows Apps is not updating correctly.
 - Negative offsets for the Windows Night Light mode are not permitted.
 
 ##### Windows 11 22H2
 - Builds 22621.674 and earlier might encounter more theme switching glitches. Please use Windows Update to update to a newer version to improve theme switching reliability.
+- Builds earlier than 22621.1105: Spotlight wallpaper will only work when using classic mode, not with the "pick a theme" option. There are no settings in the theme files yet for spotlight. As a result, spotlight may sometimes randomly deactivate and show a wrong or a solid black wallpaper.
 
 ##### Windows 10 21H1 and older
 - The ignore feature on the "Pick a theme" page will not work.
