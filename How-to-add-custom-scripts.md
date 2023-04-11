@@ -5,7 +5,7 @@ We may eventually provide full UI support for this at a later point. Please do n
 
 ## Are there any ready-to-use scripts available?
 Please check our GitHub Discussions scripts section and look for a green scripts tag:
-[Custom Script repository](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/discussions/categories/custom-scripts?discussions_q=is%3Aopen+category%3A%22Custom+scripts%22+label%3Ascript)
+[Custom script repository](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/discussions/categories/custom-scripts?discussions_q=is%3Aopen+category%3A%22Custom+scripts%22+label%3Ascript)
 
 ## How do I find the scripts config file?
 Open the Auto Dark Mode App, navigate to the Scripts section and click "Open script config".
