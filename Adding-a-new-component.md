@@ -57,7 +57,7 @@ They must be placed in `AutoDarkModeSvc\SwichComponents\Addons`
 ### Exception handling
 You are expected to handle all exceptions in the component.
 
-### Override capabilities 
+### Overrides
 
 The three main methods/properties you need to implement to get a component to work are:
 | Method or Property | Purpose |
@@ -103,6 +103,12 @@ The three main methods/properties you need to implement to get a component to wo
         // your code here
         base.DisableHook();
     }
+    
+    // set this to true if your component will cause DWM to refresh itself
+    public override bool TriggersDwmrefresh => false;
+
+    // set this to true if your component requires a DWM refresh
+    public override bool NeedsDwmRefresh => false;
 ```
 
 ### How to use UpdateSettingsState
