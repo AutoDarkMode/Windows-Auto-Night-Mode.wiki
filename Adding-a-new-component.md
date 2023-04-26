@@ -41,7 +41,7 @@ They must be placed in `AutoDarkModeSvc\SwichComponents\Addons`
     public override bool ThemeHandlerCompatibility => false;
 
     // see below for more detailed description
-    public override bool ComponentNeedsUpdate(Theme newTheme)
+    protected override bool ComponentNeedsUpdate(Theme newTheme)
     {
         // your code here
     }
