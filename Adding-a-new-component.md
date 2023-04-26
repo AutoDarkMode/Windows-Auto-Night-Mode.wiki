@@ -41,12 +41,12 @@ They must be placed in `AutoDarkModeSvc\SwichComponents\Addons`
     public override bool ThemeHandlerCompatibility => false;
 
     // see below for more detailed description
-    protected override bool ComponentNeedsUpdate(Theme newTheme)
+    protected override bool ComponentNeedsUpdate(SwitchEventArgs e)
     {
         // your code here
     }
     
-    protected override void HandleSwitch(Theme newTheme, SwitchEventArgs e)
+    protected override void HandleSwitch(SwitchEventArgs e)
     {
         // your code here
     }
