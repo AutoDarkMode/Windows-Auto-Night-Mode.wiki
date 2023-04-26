@@ -46,7 +46,7 @@ They must be placed in `AutoDarkModeSvc\SwichComponents\Addons`
         // your code here
     }
     
-    protected override void HandleSwitch(Theme newTheme)
+    protected override void HandleSwitch(Theme newTheme, SwitchEventArgs e)
     {
         // your code here
     }
@@ -100,7 +100,7 @@ The three main methods/properties you need to implement to get a component to wo
     }
  
     // call this when you need logic performed after Auto Dark Mode switched the theme instead of before
-    protected override void Callback() 
+    protected override void Callback(Theme newTheme, SwitchEventArgs e) 
     {
         // your code here
     }
@@ -119,6 +119,14 @@ It is called whenever the AutoDarkMode Config file is updated and **BEFORE** `Co
 
 If a setting in the configuration changes that affects the component, you would set its state here such that `ComponentNeedsUpdate` returns `true` next time, until the component is up-to-date again.
 **You MUST call the base class method.**
+
+### SwitchEventArgs
+
+In the HandleSwitch and Callback methods, the SwitchEventArgs, which carry information of why the switch occurred, are available.
+Available information can be:
+- The SwitchSource, which specifies where the switch originated from
+- The requested theme
+- The time when the theme switch was queued
 
 
 ### Logging
