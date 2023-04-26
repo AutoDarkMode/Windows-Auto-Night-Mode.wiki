@@ -80,30 +80,31 @@ The three main methods/properties you need to implement to get a component to wo
     public override int PriorityToDark => 30;
 
     // see below for more detailed description
-    public override void UpdateSettingsState(object newSettings)
+    protected override void UpdateSettingsState(object newSettings)
     {
-        base.UpdateSettingsState(newSettings);
         // your code here
     }
 
     // called whenever the component is enabled for the first time (Settings.Enabled changes to true).
-    // You MUST call the base class method on override 
-    public override void EnableHook()
+    protected override void EnableHook()
     {
         // your code here
-        base.EnableHook();
     }
 
     // called whenever the component is disabled (Settings.Enabled changes to false).
     // The disable hook must set all internally tracked settings to a neutral state
     // as components classes are never dereferenced.
-    // You MUST call the base class method on override
-    public override void DisableHook()
+    protected override void DisableHook()
     {
         // your code here
-        base.DisableHook();
     }
-    
+ 
+    // call this when you need logic performed after Auto Dark Mode switched the theme instead of before
+    protected override void Callback() 
+    {
+        // your code here
+    }
+
     // set this to true if your component will cause DWM to refresh itself
     public override bool TriggersDwmrefresh => false;
 
