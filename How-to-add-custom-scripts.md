@@ -50,6 +50,8 @@ Component:
     ArgsDark: [C:\test.ps1, -message dark -emotion 'happy']
     AllowedSources: [Any]
 
+  # Example for calling cmd silently
+  # You can replace the "echo I am a dark command" with a patch to a batch file
   - Name: MyOtherApp
     Command: cmd
     ArgsLight: 
