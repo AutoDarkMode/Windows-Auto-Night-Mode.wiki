@@ -38,18 +38,41 @@ They must be placed in `AutoDarkModeSvc\SwichComponents\Addons`
  {
     // if you need a constructor, call it like this
     public MyComponentSwitch() : base() { /*your code here*/ }
+    protected Theme currentComponentTheme = Theme.Unknown;
     public override bool ThemeHandlerCompatibility => false;
 
     // see below for more detailed description
     protected override bool ComponentNeedsUpdate(SwitchEventArgs e)
     {
         // your code here
+        // minimal example:
+        if (currentComponentTheme != e.Theme) {
+            return true;
+        }
+        return false;
     }
     
     protected override void HandleSwitch(SwitchEventArgs e)
     {
         // your code here
+        // minimal example:
+        currentComponentTheme = e.Theme;
     }
+
+    // called whenever the component is enabled for the first time (Settings.Enabled changes to true).
+    protected override void EnableHook()
+    {
+        currentComponentTheme = Theme.Unknown;
+    }
+
+    // called whenever the component is disabled (Settings.Enabled changes to false).
+    // The disable hook must set all internally tracked settings to a neutral state
+    // as components classes are never dereferenced.
+    protected override void DisableHook()
+    {
+        // your code here
+    }
+ 
 
  }
 ```
@@ -85,20 +108,6 @@ The three main methods/properties you need to implement to get a component to wo
         // your code here
     }
 
-    // called whenever the component is enabled for the first time (Settings.Enabled changes to true).
-    protected override void EnableHook()
-    {
-        // your code here
-    }
-
-    // called whenever the component is disabled (Settings.Enabled changes to false).
-    // The disable hook must set all internally tracked settings to a neutral state
-    // as components classes are never dereferenced.
-    protected override void DisableHook()
-    {
-        // your code here
-    }
- 
     // call this when you need logic performed after Auto Dark Mode switched the theme instead of before
     protected override void Callback(Theme newTheme, SwitchEventArgs e) 
     {
@@ -117,9 +126,7 @@ It is called whenever the AutoDarkMode Config file is updated and **BEFORE** `Co
 
 **Note: This method will be called regardless of whether the change affects the component or not**
 
-If a setting in the configuration changes that affects the component, you would set its state here such that `ComponentNeedsUpdate` returns `true` next time, until the component is up-to-date again.
-**You MUST call the base class method.**
-
+If a setting in the configuration changes that affects the component, you would set its state here such that `ComponentNeedsUpdate` returns `true` next time, until the component is up-to-date again. Calling the base method is not required because it is empty.
 ### SwitchEventArgs
 
 In the HandleSwitch and Callback methods, the SwitchEventArgs, which carry information of why the switch occurred, are available.
