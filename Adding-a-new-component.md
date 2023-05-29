@@ -225,7 +225,7 @@ public class Addons
 ```
 
 ## Registering a component
-You can now add your component to the component manager by opening `AutoDarkModeSvc\ComponentManager.cs`
+You can now add your component to the component manager by opening `AutoDarkModeSvc\Core\ComponentManager.cs`
 
 You will need to register it in three places.
 
