@@ -38,42 +38,18 @@ They must be placed in `AutoDarkModeSvc\SwichComponents\Addons`
  {
     // if you need a constructor, call it like this
     public MyComponentSwitch() : base() { /*your code here*/ }
-    protected Theme currentComponentTheme = Theme.Unknown;
     public override bool ThemeHandlerCompatibility => false;
 
     // see below for more detailed description
     protected override bool ComponentNeedsUpdate(SwitchEventArgs e)
     {
         // your code here
-        // minimal example:
-        if (currentComponentTheme != e.Theme) {
-            return true;
-        }
-        return false;
     }
     
     protected override void HandleSwitch(SwitchEventArgs e)
     {
         // your code here
-        // minimal example:
-        currentComponentTheme = e.Theme;
     }
-
-    // called whenever the component is enabled for the first time (Settings.Enabled changes to true).
-    protected override void EnableHook()
-    {
-        currentComponentTheme = Theme.Unknown;
-    }
-
-    // called whenever the component is disabled (Settings.Enabled changes to false).
-    // The disable hook must set all internally tracked settings to a neutral state
-    // as components classes are never dereferenced.
-    protected override void DisableHook()
-    {
-        // your code here
-    }
- 
-
  }
 ```
 
@@ -101,6 +77,20 @@ The three main methods/properties you need to implement to get a component to wo
     // the order in which the component is invoked when switching to light or dark mode
     public override int PriorityToLight => 30;
     public override int PriorityToDark => 30;
+
+    // called whenever the component is enabled for the first time (Settings.Enabled changes to true).
+    protected override void EnableHook()
+    {
+        // your code here
+    }
+
+    // called whenever the component is disabled (Settings.Enabled changes to false).
+    // The disable hook must set all internally tracked settings to a neutral state
+    // as components classes are never dereferenced.
+    protected override void DisableHook()
+    {
+        // your code here
+    }
 
     // see below for more detailed description
     protected override void UpdateSettingsState(object newSettings)
