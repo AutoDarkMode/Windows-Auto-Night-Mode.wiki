@@ -78,6 +78,7 @@ public override void Fire()
    if (State.SwitchApproach.ThemeSwitchApproaching && !MonitoringActive && AllowMonitoring)
    {
       Logger.Info($"start monitoring whatever I need");
+      // Name is already available in a module
       State.PostponeManager.Add(new(Name, isUserClearable: true));
    
       // monitoring can only be used again once the reset condition has been met
