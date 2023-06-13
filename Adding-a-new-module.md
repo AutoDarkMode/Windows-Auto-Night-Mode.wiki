@@ -29,6 +29,16 @@ namespace AutoDarkModeSvc.Modules
              // call your logic here
          });
      }   
+
+     public override void EnableHook()
+     {
+        // optional, you can leave the enablehook out if you don't need it
+     }
+
+     public override void DisableHook()
+     {
+         // optional, you can leave the disablehook out if you don't need it
+     }
      // implement as usual
     }
 }
@@ -43,6 +53,8 @@ You will then need to override
 - `TimerAffinity`, which is the unique name of a timer this module should run on. 
 
 There are preconfigured timer names in `Timers/TimerName.cs` that tick at different intervals. An example on how to add new timers will come at a later point in time.
+
+In addition, there is an `EnableHook` and a `DisableHook` available to you in case you need to perform logic once the module is activated/deactivated, i.e when using the postpone system.
 
 ## Adding a module to the module warden
 Each module is automatically controlled by the module warden, which is a module itself that runs by default. It manages enabling and disabling modules on any timer based on the current configuration file state. You can add your modules to the software by changing the `Fire()` method in `Modules/ModuleWardenModule.cs`
