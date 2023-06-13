@@ -82,3 +82,7 @@ Our final call then looks like this:
 `AutoManageModule(typeof(MyModule).Name, typeof(MyModule), true, config.MyModuleProperty.Enabled);`
 
 And that's it. Your module will now be managed automatically. Next steps would be providing a user interface element that controls your module.
+
+## Using modules to postpone theme switches
+
+Pleas confer our documentation on how to handle [postones in Auto Dark Mode.](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/wiki/Postpone-System)
