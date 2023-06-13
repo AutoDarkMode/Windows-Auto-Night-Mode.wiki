@@ -87,6 +87,7 @@ public override void Fire()
    if (MonitoringActive)
    {
       // do my costly stuff
+      // if condition has been met, set MonitoringActive to false
    }
 }
 ```
