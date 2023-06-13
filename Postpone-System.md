@@ -4,7 +4,7 @@ Auto Dark Mode has two main components. The first part is the postpone manager w
 ## Postpone Manager
 
 The postpone manager in Auto Dark Mode delays and pauses theme switches.
-It will temporarily disable **Governors**, which are responsible for requesting theme switches upon light/dark states according to an input source (for example, system time, or windows night light).
+It will temporarily disable **Governors**, which are responsible for configuring light/dark states according to an input source (for example, system time, or windows night light) and requesting theme switches automatically.
 
 Usually [modules](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/wiki/Adding-a-new-module) will want to make use of the postpone system to modify the theme switch behavior, although system events and user input (UI, keybinds, etc.) are also uses cases.
 
