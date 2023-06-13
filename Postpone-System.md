@@ -8,7 +8,7 @@ It will temporarily overpower **Governors**, which are responsible for configuri
 
 Usually [modules](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/wiki/Adding-a-new-module) will want to make use of the postpone system to modify the theme switch behavior, although system events and user input (UI, keybinds, etc.) are also uses cases.
 
-Essentially, the postpone system is a list which you can add and remove from. If at least one element is present in the list, theme switching will be postponed. Once the list is empty, theme switching (governors) will be re-enabled.
+Essentially, the postpone system is a list which you can add to and remove from. If at least one element is present in the list, theme switching will be postponed. Once the list is empty, theme switching (governors) will be re-enabled.
 
 The postpone manager is available within the Auto Dark Mode `GlobalState`.
 
