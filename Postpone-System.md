@@ -53,7 +53,7 @@ public override void DisableHook()
 ## Theme approach listener with `IAutoDarkModeModule`
 Auto Dark Mode provides a property to check if a theme switch is about to happen.
 For time based governors, this will happen one timer tick before a switch is triggered.
-The night light governor, if a postpone module is registered, will wait for one timer tick because we can't anticipate when the night light state switches.
+The night light governor, if a postpone module is registered, will instead wait for one timer tick after the state switches. This happens because we can't anticipate when the night light state switches.
 
 ### Why do we need this?
 Modules are on a fixed timer that will periodically call its `Fire()`method.
