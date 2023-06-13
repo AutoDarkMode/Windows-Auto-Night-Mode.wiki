@@ -65,6 +65,7 @@ You can check this variable in your [module](https://github.com/AutoDarkMode/Win
 ```C#
 private bool AllowMonitoring { get; set; }
 private bool MonitoringActive { get; set; }
+GlobalState State { get; } = GlobalState.Instance();
 
 public override void Fire() 
 {
