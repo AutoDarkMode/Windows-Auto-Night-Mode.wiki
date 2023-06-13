@@ -69,7 +69,7 @@ if (State.SwitchApproach.ThemeSwitchApproaching)
    // monitoring is a class level variable within the module
    if (!monitoring) 
    {
-     // start monitoring, add postpone
+     // start monitoring
      monitoring = true;
    }
 }
