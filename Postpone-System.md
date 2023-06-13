@@ -56,7 +56,7 @@ For time based governors, this will happen one timer tick before a switch is tri
 The night light governor, if a postpone module is registered, will instead wait for one timer tick after the state switches. This happens because we can't anticipate when the night light state is updated.
 
 ### Why do we need this?
-Modules are on a fixed timer that will periodically poll them by invoking its `Fire()`method.
+Modules are on a fixed timer that will periodically poll them by invoking its `Fire()` method.
 If a module postpones in Auto Dark Mode, it should not be performing costly logic operations unnecessarily. For that reason we only want them to start operating shortly before a switch occurs, and keep running UNTIL their condition has been cleared. Then they will return to sleep again.
 
 ### How?
