@@ -14,7 +14,7 @@ The postpone manager is available within the Auto Dark Mode `GlobalState`.
 
 You can get an instance like this:
 ```C#
-GlobalState State { get; } = GlobalState.Instance();
+private GlobalState State { get; } = GlobalState.Instance();
 ```
 
 If you would like to add a postpone, you can do it like this
@@ -65,7 +65,7 @@ You can check this variable in your [module](https://github.com/AutoDarkMode/Win
 ```C#
 private bool AllowMonitoring { get; set; }
 private bool MonitoringActive { get; set; }
-GlobalState State { get; } = GlobalState.Instance();
+private GlobalState State { get; } = GlobalState.Instance();
 
 public override void Fire() 
 {
