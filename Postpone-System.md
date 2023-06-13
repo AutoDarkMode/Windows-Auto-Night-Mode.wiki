@@ -63,21 +63,31 @@ If a module postpones in Auto Dark Mode, it should not be performing costly logi
 
 You can check this variable in your [module](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/wiki/Adding-a-new-module) and start performing higher-cost logic to determine whether a switch is supposed to be postponed or not.
 ```C#
-if (State.SwitchApproach.ThemeSwitchApproaching)
-{
-   // set a flag to allow monitoring to happen
-   // monitoring is a class level variable within the module
-   if (!monitoring) 
-   {
-     // start monitoring
-     monitoring = true;
-   }
-}
+private bool AllowMonitoring { get; set; }
+private bool MonitoringActive { get; set; }
 
-if (monitoring) 
+public override void Fire() 
 {
-   // do monitor stuff, add the postpone until you no longer need it
-   // once you're done, set monitoring = false and remove the postpone
+   // this is a basic set/reset guard simliar to a SR flip-flop
+   if (!State.SwitchApproach.ThemeSwitchApproaching && !MonitoringActive)
+   {
+      AllowMonitoring = true;
+   }
+   // if a theme switch is approaching and the module is not monitoring yet, we need to enable the module
+   if (State.SwitchApproach.ThemeSwitchApproaching && !MonitoringActive && AllowMonitoring)
+   {
+      Logger.Info($"starting GPU usage monitoring, theme switch pending");
+      State.PostponeManager.Add(new(Name, isUserClearable: true));
+   
+      // monitoring can only be used again once the reset condition has been met
+      AllowMonitoring = false;
+      MonitoringActive = true;
+   }
+
+   if (MonitoringActive)
+   {
+      // do my costly stuff
+   }
 }
 ```
 
