@@ -69,7 +69,7 @@ GlobalState State { get; } = GlobalState.Instance();
 
 public override void Fire() 
 {
-   // this is a basic set/reset guard simliar to a SR flip-flop
+   // this is a basic set/reset guard similar to a SR flip-flop
    if (!State.SwitchApproach.ThemeSwitchApproaching && !MonitoringActive)
    {
       AllowMonitoring = true;
