@@ -19,3 +19,4 @@ You can find more info on its dedicated page:
 # For developers
 - [Adding new components](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/wiki/Adding-a-new-component)
 - [Adding new modules](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/wiki/Adding-a-new-module)
+- [Interacting with the postpone system](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/wiki/Postpone-System)
