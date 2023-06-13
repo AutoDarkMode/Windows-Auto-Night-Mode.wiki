@@ -66,6 +66,7 @@ You can check this variable in your [module](https://github.com/AutoDarkMode/Win
 if (State.SwitchApproach.ThemeSwitchApproaching)
 {
    // set a flag to allow monitoring to happen
+   // monitoring is a class level variable within the module
    if (!monitoring) 
    {
      // start monitoring, add postpone
