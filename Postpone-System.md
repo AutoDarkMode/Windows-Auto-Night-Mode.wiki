@@ -76,7 +76,7 @@ public override void Fire()
    // if a theme switch is approaching and the module is not monitoring yet, we need to enable the module
    if (State.SwitchApproach.ThemeSwitchApproaching && !MonitoringActive && AllowMonitoring)
    {
-      Logger.Info($"starting GPU usage monitoring, theme switch pending");
+      Logger.Info($"start monitoring whatever I need");
       State.PostponeManager.Add(new(Name, isUserClearable: true));
    
       // monitoring can only be used again once the reset condition has been met
