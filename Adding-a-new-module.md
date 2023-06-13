@@ -39,6 +39,8 @@ namespace AutoDarkModeSvc.Modules
      {
          // optional, you can leave the disablehook out if you don't need it
      }
+
+
      // implement as usual
     }
 }
