@@ -89,6 +89,7 @@ public override void Fire()
    {
       // do my costly stuff
       // if condition has been met, set MonitoringActive to false
+      State.PostponeManager.Remove(new(Name, isUserClearable: true));
    }
 }
 ```
