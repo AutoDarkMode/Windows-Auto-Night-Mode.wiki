@@ -1,6 +1,7 @@
 This list represents a number of Apps & alternatives reacting to the Windows App Theme.
 
 ## Alternatives
+* FileZilla: [WinSCP](https://winscp.net/)
 * Notepad: [Notepads](https://www.microsoft.com/store/productId/9NHL4NSC67WM)
 
 ## Plugins
@@ -11,5 +12,15 @@ This list represents a number of Apps & alternatives reacting to the Windows App
 * Firefox: [Dark Reader](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/wiki/Dark-Mode-for-Webbrowser)
 
 ## Apps
+* Anki (Tools → Preferences → User Interface → Theme → Follow System)
+* [Cold Turkey Blocker](https://getcoldturkey.com/) (requires v4.4 | Settings → Themes → Application Themes → System)
+* Discord (Settings → Appearance → Theme → Sync with Computer)
+* Macrium Reflect (Other Tasks → Change Theme → Windows Color Theme)
+* Microsoft Office (File → Options → Office theme)
+* [OnionMedia](https://www.microsoft.com/store/productid/9N252NJJQB65?ocid=pdpshare)
 * [Telegram Desktop](https://www.microsoft.com/store/productId/9NZTWSQNTD0S) (Three-stroke-menu → Settings → Chat settings → Auto-Night Mode)
+* [Twinkle Tray](https://www.microsoft.com/store/productid/9PLJWWSV01LK)
 * [Visual Studio Code](https://code.visualstudio.com/) (Add _"window.autoDetectColorScheme": true_ in settings.json
+* VMWare
+* Windows Terminal
+* WinSCP
