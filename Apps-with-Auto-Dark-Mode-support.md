@@ -1,4 +1,4 @@
-This list represents a number of Apps & alternatives reacting to the Windows App Theme.
+This list represents a number of apps adapting to the Windows app theme. We also list some plugins and alternatives for popular tools.
 
 ## Alternatives
 * FileZilla: [WinSCP](https://winscp.net/)
