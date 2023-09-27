@@ -1,4 +1,4 @@
-Here you can find a list of limitations for the latest ADM Version **10.3.2.24**, as well as issues we are aware of that may or may not be fixed in the future:
+Here you can find a list of limitations for the latest ADM Version **10.4.1.1**, as well as issues we are aware of that may or may not be fixed in the future:
 
 ## Unsupported scenarios
 - Themes with a fake signature that require a theme signature verification bypass (themes that need to be applied via SecureUxTheme or other theme patchers)
