@@ -5,8 +5,9 @@ _Note: Dark Reader is not affiliated with the Auto Dark Mode team. We are not li
 
 ## Set up your browser to follow system theme
 Dark Reader listens to the theme of your web browser. So we first need to activate the automatic dark theme of your browser.
-* **Firefox:** Three lines menu → Add-ons and Themes → enable _System theme - automatic_.
-* **MS Edge:** Three dots menu → Settings → Appearance → System default.
+* **Firefox:** Three lines menu → Add-ons and Themes → Enable _System theme - automatic_.
+* **Google Chrome:** Three dots menu → Settings → Appearance → Mode → _Device_.
+* **Microsoft Edge:** Three dots menu → Settings → Appearance → System default.
 
 ## Download Dark Reader
 [Download Dark Reader for Firefox](https://addons.mozilla.org/en-US/firefox/addon/darkreader/)  
@@ -25,4 +26,6 @@ For the next step, click on the _Configure automation_ button next to the gear i
 
 Now you just need to activate _Use system color scheme_ in the newly opened menu. 
 
-![Screenshot of the option menu, that allows multiple automation settings](https://raw.githubusercontent.com/AutoDarkMode/Windows-Auto-Night-Mode/master/Wiki/DarkReader_InstallationTutorial_MSEdge_3.png)  
+![Screenshot of the option menu, that allows multiple automation settings](https://raw.githubusercontent.com/AutoDarkMode/Windows-Auto-Night-Mode/master/Wiki/DarkReader_InstallationTutorial_MSEdge_3.png)
+
+Welcome to the dark side!  :)
