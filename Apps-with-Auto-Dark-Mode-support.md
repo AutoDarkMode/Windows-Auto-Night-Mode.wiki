@@ -3,7 +3,7 @@ This list represents a number of apps adapting to the Windows app theme. We also
 ## Alternatives
 * FileZilla: [WinSCP](https://winscp.net/)
 * Notepad: [Notepads](https://www.microsoft.com/store/productId/9NHL4NSC67WM)
-* VLC Media Player: [Screenbox](https://www.microsoft.com/store/productId/9NTSNMSVCB5L)
+* VLC media player: [Screenbox](https://www.microsoft.com/store/productId/9NTSNMSVCB5L)
 
 ## Plugins
 * Visual Studio: [Auto Theme Switcher for Win10 Dark Mode](https://marketplace.visualstudio.com/items?itemName=NickJohn.AutoThemeSwitcherForWin10DarkMode)
@@ -11,6 +11,7 @@ This list represents a number of apps adapting to the Windows app theme. We also
 * Google Chrome: [Dark Reader](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/wiki/Dark-Mode-for-Webbrowser)
 * Microsoft Edge: [Dark Reader](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/wiki/Dark-Mode-for-Webbrowser)
 * Firefox: [Dark Reader](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/wiki/Dark-Mode-for-Webbrowser)
+* Thunderbird: [Dark Reader](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/wiki/Dark-Mode-for-Webbrowser)
 
 ## Apps
 * Anki _(Learning)_: Tools → Preferences → User Interface → Theme → Follow System
