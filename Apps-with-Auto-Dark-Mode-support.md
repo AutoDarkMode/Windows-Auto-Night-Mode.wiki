@@ -16,10 +16,16 @@ This list represents a number of apps adapting to the Windows app theme. We also
 * [Bitwarden](https://bitwarden.com/) (Settings → Themes → System)
 * [Cold Turkey Blocker](https://getcoldturkey.com/) (Settings → Themes → Application Theme → System)
 * Discord (Settings → Appearance → Theme → Sync with Computer)
+* [foobar2000](https://www.foobar2000.org/) (Music Player): File → Preferences → Display → Default User Interface → Colors and Fonts → Dark Mode → Use system setting
 * [KeePassXC](https://keepassxc.org/) (Password Manager): View → Theme → Automatic
 * Macrium Reflect (Other Tasks → Change Theme → Windows Color Theme)
 * Microsoft Office (File → Options → Office theme)
+* [Microsoft PowerToys](https://learn.microsoft.com/en-us/windows/powertoys/) (System Utilities): General → Appearance & behavior → App theme → Windows default
+* [Notepad++](https://notepad-plus-plus.org/) (Text Editor): Settings → Preferences → Dark Mode → Follow Windows
+* [Obsidian](https://obsidian.md/) (Notebook): Settings → Appearance → Themes → Default
+* [Okular](https://okular.kde.org/) (Document Viewer): Settings → Color Scheme → Default
 * [OnionMedia](https://www.microsoft.com/store/productid/9N252NJJQB65?ocid=pdpshare)
+* [paint.net](https://getpaint.net/) (Photo Editor): Settings → User Interface → Color Scheme → Default
 * Screenbits
 * [Telegram Desktop](https://www.microsoft.com/store/productId/9NZTWSQNTD0S) (Three-stroke-menu → Settings → Chat settings → Auto-Night Mode)
 * [Twinkle Tray](https://www.microsoft.com/store/productid/9PLJWWSV01LK)
