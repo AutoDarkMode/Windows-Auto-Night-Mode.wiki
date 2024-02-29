@@ -4,7 +4,7 @@ And the best thing: Dark Reader can also react to Auto Dark Mode! As soon as Aut
 _Note: Dark Reader is not affiliated with the Auto Dark Mode team. We are not liable for it._
 
 ## Set up your browser to follow app theme
-Dark Reader listens to the theme of your web browser. So we first need to activate the automatic dark theme of your browser.
+Dark Reader listens to the theme of your web browser. So you first need to activate the automatic dark theme of your browser.
 * **Firefox:** Three lines menu → Add-ons and Themes → Enable _System theme - automatic_.
 * **Google Chrome:** Three dots menu → Settings → Appearance → Mode → _Device_.
 * **Microsoft Edge:** Three dots menu → Settings → Appearance → System default.
