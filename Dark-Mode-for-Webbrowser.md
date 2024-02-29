@@ -1,9 +1,9 @@
 The additional browser extension **Dark Reader** helps you exploring the web in the night. It colors every website to dark, even if it doesn't have an official dark mode.  
-And the best thing: Dark Reader can also react to Auto Dark Mode! As soon as Auto Dark Mode changes your system theme, Dark Reader will react to that.
+And the best thing: Dark Reader can also react to Auto Dark Mode! As soon as Auto Dark Mode changes your app theme, Dark Reader will react to that.
 
 _Note: Dark Reader is not affiliated with the Auto Dark Mode team. We are not liable for it._
 
-## Set up your browser to follow system theme
+## Set up your browser to follow app theme
 Dark Reader listens to the theme of your web browser. So we first need to activate the automatic dark theme of your browser.
 * **Firefox:** Three lines menu → Add-ons and Themes → Enable _System theme - automatic_.
 * **Google Chrome:** Three dots menu → Settings → Appearance → Mode → _Device_.
