@@ -11,7 +11,7 @@ This list represents a number of apps adapting to the Windows app theme. We also
 * Google Chrome: [Dark Reader](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/wiki/Dark-Mode-for-Webbrowser)
 * Microsoft Edge: [Dark Reader](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/wiki/Dark-Mode-for-Webbrowser)
 * Firefox: [Dark Reader](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/wiki/Dark-Mode-for-Webbrowser)
-* Thunderbird: [Dark Reader](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/wiki/Dark-Mode-for-Webbrowser)
+* Thunderbird: [Dark Reader](https://addons.thunderbird.net/de/thunderbird/addon/darkreader/)
 
 ## Apps
 * Anki _(Learning)_: Tools → Preferences → User Interface → Theme → Follow System
