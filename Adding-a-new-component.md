@@ -105,7 +105,7 @@ The three main methods/properties you need to implement to get a component to wo
     }
 
     // set this to true if your component will cause DWM to refresh itself
-    public override bool TriggersDwmrefresh => false;
+    public override bool TriggersDwmRefresh => false;
 
     // set this to true if your component requires a DWM refresh
     public override bool NeedsDwmRefresh => false;
