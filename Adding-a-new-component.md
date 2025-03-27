@@ -206,7 +206,7 @@ All public properties will get serialized and deserialized.
 The settings object can be reached in the component via `Settings.Component.{whatever properties you have defined}`
 
 ### Adding a settings object to the config:
-Open the `AutoDarkModeConfig\AdmConfig.cs` file
+Open the `AutoDarkModeLib\AdmConfig.cs` file
 
 Add your component to the Addons object like so:
 ```C#
