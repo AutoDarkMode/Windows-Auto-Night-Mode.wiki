@@ -1,8 +1,5 @@
 Here you can find a list of limitations for the latest ADM Version **10.4.1.1**, as well as issues we are aware of that may or may not be fixed in the future:
 
-## Unsupported scenarios
-- Themes with a fake signature that require a theme signature verification bypass (themes that need to be applied via SecureUxTheme or other theme patchers)
-
 ## Behavior that is normal and not a bug
 - Changing the offset of night light right after it activated may cause the theme to switch back as the switch time is moved to the past.<br/>
   We are only able to detect if night light turns on or off and the time when it changes state at the moment.
@@ -16,9 +13,7 @@ Here you can find a list of limitations for the latest ADM Version **10.4.1.1**,
 #### Related to Windows
 
 ##### General
-- **Taskbar, Tray, Explorer and the Start menu are occasionally not updating their theme properly. This may include text and window elements / background color.** Close and open the window or press the windows key to fix it.
-- Roamed themes may cause wallpapers and Windows/Apps system theme switch to malfunction.
-- The loading splash-screen color of UWP/native Windows Apps is not updating correctly.
+- Roamed themes may cause wallpaper switch to malfunction.
 - Negative offsets for the Windows Night Light mode are not permitted.
 
 ##### Windows 11 22H2
@@ -30,5 +25,4 @@ Here you can find a list of limitations for the latest ADM Version **10.4.1.1**,
 
 #### Related to Auto Dark Mode
 
-- Mica in the app only works when titlebar colors are disabled and only on Windows 11 22H2 and up.
 - When you don't use Auto Dark Mode to switch your apps theme while having the auto switch notifications enabled, the following limitation applies: Starting the service and choosing to postpone the theme immediately will cause theme changes via our GUI to instantly trigger a full theme switch, disregarding postpone status. After this switch has been performed, postponing while changing theme settings in the UI will function as expected.
