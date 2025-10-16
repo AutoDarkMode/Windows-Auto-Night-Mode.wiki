@@ -14,7 +14,6 @@ Here you can find a list of limitations for the latest ADM Version **11.1.0.0**,
 
 #### Related to Windows
 
-##### General
 - Roamed themes may cause wallpaper switch to malfunction.
 - Negative offsets for the Windows Night Light mode are not permitted.
 
