@@ -1,4 +1,4 @@
-Here you can find a list of limitations for the latest ADM Version **11.0.0.12**, as well as issues we are aware of that may or may not be fixed in the future:
+Here you can find a list of limitations for the latest ADM Version **11.1.0.0**, as well as issues we are aware of that may or may not be fixed in the future:
 
 ## Behavior that is normal and not a bug
 - Changing the offset of night light right after it activated may cause the theme to switch back as the switch time is moved to the past.<br/>
@@ -8,6 +8,7 @@ Here you can find a list of limitations for the latest ADM Version **11.0.0.12**
 ## Known limitations where a solution is expected to be found in the future
 - Wallpapers may not update correctly for single monitor systems that use virtual desktops
 - Using a different charset than CodePage1252 or ANSI in the theme name may result in failed theme switches
+- Jumplists don't work
 
 ## Known limitations of things that have little chance of fixing
 
