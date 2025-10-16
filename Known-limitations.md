@@ -7,6 +7,7 @@ Here you can find a list of limitations for the latest ADM Version **11.0.0.12**
 
 ## Known limitations where a solution is expected to be found in the future
 - Wallpapers may not update correctly for single monitor systems that use virtual desktops
+- Using a different charset than CodePage1252 or ANSI in the theme name may result in failed theme switches
 
 ## Known limitations of things that have little chance of fixing
 
@@ -15,13 +16,6 @@ Here you can find a list of limitations for the latest ADM Version **11.0.0.12**
 ##### General
 - Roamed themes may cause wallpaper switch to malfunction.
 - Negative offsets for the Windows Night Light mode are not permitted.
-
-##### Windows 11 22H2
-- Builds 22621.674 and earlier might encounter more theme switching glitches. Please use Windows Update to update to a newer version to improve theme switching reliability.
-- Builds earlier than 22621.1105: Spotlight wallpaper will only work when using classic mode, not with the "pick a theme" option. There are no settings in the theme files yet for spotlight. As a result, spotlight may sometimes randomly deactivate and show a wrong or a solid black wallpaper.
-
-##### Windows 10 21H1 and older
-- The ignore feature on the "Pick a theme" page will not work.
 
 #### Related to Auto Dark Mode
 
