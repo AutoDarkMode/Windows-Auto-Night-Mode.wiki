@@ -4,7 +4,7 @@ Here you can find some useful information about the app. Just check out the side
 
 # For everyone
 - [Known issues and limitations](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/wiki/Known-limitations)
-- [Troubleshooting (Version X)](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/wiki/Troubleshooting)
+- [Troubleshooting](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/wiki/Troubleshooting)
 - [List of Apps with Auto Dark Mode support](https://github.com/Armin2208/Windows-Auto-Night-Mode/wiki/Apps-with-Auto-Dark-Mode-support)
 - [Dark Mode for Webbrowser](https://github.com/Armin2208/Windows-Auto-Night-Mode/wiki/Dark-Mode-for-Webbrowser)
 - [Command line arguments/parameters](https://github.com/Armin2208/Windows-Auto-Night-Mode/wiki/Command-line-arguments-%7C-parameters)
