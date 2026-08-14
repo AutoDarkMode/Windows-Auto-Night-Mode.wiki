@@ -2,7 +2,7 @@ This list represents a number of apps adapting to the Windows app theme. We also
 
 ## Alternatives
 * FileZilla: [WinSCP](https://winscp.net/)
-* Notepad: [Notepads](https://www.microsoft.com/store/productId/9NHL4NSC67WM)
+* Notepad on Windows 10: [Notepads](https://www.microsoft.com/store/productId/9NHL4NSC67WM)
 * VLC media player: [Screenbox](https://www.microsoft.com/store/productId/9NTSNMSVCB5L)
 
 ## Plugins
