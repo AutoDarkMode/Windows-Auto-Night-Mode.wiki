@@ -2,7 +2,6 @@ Here you can find a list of limitations for the latest Auto Dark Mode version **
 
 ## Known issues of the current release
 - The process list on the condition page isn't filtering processes while typing (tracked in https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/issues/1105).
-- We are investigating in some config saving issues, resulting in app language and window size not being saved properly (tracked in https://github.com/AutoDarkMode/Windows-Auto-Night-Mode/issues/1249).
 
 ## Behavior that is normal and not a bug
 - Changing the offset of night light right after it activated may cause the theme to switch back as the switch time is moved to the past.<br/>
